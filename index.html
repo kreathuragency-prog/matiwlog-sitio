@@ -89,8 +89,33 @@ a{color:inherit}
 .post{flex:none;width:min(82vw,560px);border-radius:22px;background:var(--sand);color:var(--ink);overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.4);transform:rotate(var(--r,0deg));position:relative}
 .post .media{position:relative;aspect-ratio:16/10;background:var(--ink-2);overflow:hidden}
 .post .media video,.post .media img{width:100%;height:100%;object-fit:cover}
-.post .media .ill{position:absolute;inset:0;display:grid;place-items:center;background:radial-gradient(circle at 50% 120%,var(--sun) 0,var(--coral) 35%,#3b2a4a 75%)}
-.post .media .ill svg{width:42%;height:auto;color:var(--sand);opacity:.95}
+/* paradas con varias fotos: pasan solas, con acercamiento lento y barras de avance */
+.fotos .f{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.1s ease}
+.fotos .f.on{opacity:1;z-index:2}
+.fotos .f.sale{opacity:1;z-index:1;transition:none}
+.fotos .f img,.fotos .f video{display:block}
+.fotos .f img{transform-origin:var(--o,50% 50%)}
+.fotos .f.on img,.fotos .f.sale img{animation:kb 7s linear both}
+@keyframes kb{to{transform:scale(1.08)}}
+.fotos .sig{position:absolute;inset:0;z-index:3;width:100%;margin:0;padding:0;border:0;background:none;cursor:pointer}
+.fotos .sig:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.fotos .ctl{position:absolute;left:0;right:0;bottom:0;z-index:4;display:flex;align-items:center;gap:10px;padding:26px 12px 7px;background:linear-gradient(rgba(13,22,30,0),rgba(13,22,30,.55));pointer-events:none}
+.fotos .ctl>*{pointer-events:auto}
+.fotos .pp{flex:none;display:grid;place-items:center;width:30px;height:30px;padding:0;border:1px solid rgba(243,233,214,.5);border-radius:50%;background:rgba(13,22,30,.55);color:var(--sand);cursor:pointer}
+.fotos .pp svg{width:12px;height:12px;fill:currentColor}
+.fotos .pp .play,.fotos .pp[aria-pressed=true] .pausa{display:none}
+.fotos .pp[aria-pressed=true] .play{display:block}
+.fotos .pp:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.fotos .segs{flex:1;display:flex;gap:4px}
+.fotos .seg{flex:1;position:relative;height:24px;cursor:pointer}
+.fotos .seg::before,.fotos .seg i{content:"";position:absolute;left:0;right:0;top:50%;height:3px;margin-top:-1.5px;border-radius:3px}
+.fotos .seg::before{background:rgba(243,233,214,.35)}
+.fotos .seg i{background:var(--sand);transform:scaleX(0);transform-origin:left center}
+.fotos .seg.hecho i{transform:none}
+.fotos .seg.on i{animation:llena var(--d,4.2s) linear both}
+@keyframes llena{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.fotos.quieta .f img,.fotos.quieta .seg.on i{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.fotos .f{transition-duration:.25s}.fotos .f.on img,.fotos .f.sale img{animation:none}}
 .post .body{padding:1.1rem 1.25rem 1.3rem;display:grid;gap:.35rem}
 .post .n{color:var(--sea-2)}
 .post h3{font-family:Shrikhand,Georgia,serif;font-weight:400;font-size:clamp(1.5rem,3.6vw,2rem);line-height:1.05}
@@ -175,7 +200,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--foam)}
 <!-- IDIOMAS · inicio -->
 <script>!function(){try{var d=document,h=d.documentElement,m=/[?&]lang=(en|de|pt)(&|$)/.exec(location.search),l=m?m[1]:/[?&]lang=es(&|$)/.test(location.search)?"es":localStorage.getItem("kr-idioma");if(/^(en|de|pt)$/.test(l||"")){h.setAttribute("data-kr-idioma",l);h.className+=" kri-espera";var s=d.createElement("script");s.src="/idiomas/textos/"+l+".js?v=20261112";s.async=!0;s.setAttribute("data-kri-textos",l);d.head.appendChild(s);setTimeout(function(){h.className=h.className.replace(" kri-espera","")},3000)}}catch(e){}}()</script>
 <style>.kri-espera body{opacity:0}</style>
-<script src="/idiomas/idiomas.js?v=20261112" async></script>
+<script src="/idiomas/idiomas.js?v=20261204" async></script>
 <!-- IDIOMAS · fin -->
 </head>
 <body>
@@ -213,11 +238,29 @@ footer a{text-decoration:none}footer a:hover{color:var(--foam)}
   <div class="pin">
     <div class="track" id="track">
       <article class="post" style="--r:-1.2deg">
-        <div class="media"><div class="ill"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 18a10 10 0 0 1 20 0v4"/><rect x="14" y="22" width="36" height="34" rx="9"/><path d="M14 38h36M26 38v6h12v-6"/></svg></div></div>
+        <div class="media fotos" data-parada="01" role="group" aria-label="Fotos del viaje por Sudamérica">
+          <figure class="f on" style="--o:50% 30%"><img src="media/historia/ruta/sudamerica-01-rapel-banos.webp" loading="lazy" width="864" height="540" alt="Matías bajando en rapel por una cascada en Baños, Ecuador" decoding="async"><figcaption class="stamp">Baños, Ecuador · 2014</figcaption></figure>
+          <figure class="f" style="--o:60% 40%"><img data-src="media/historia/ruta/sudamerica-02-machu-picchu.webp" width="960" height="600" alt="Machu Picchu con el Huayna Picchu al fondo" decoding="async"><figcaption class="stamp">Machu Picchu, Perú</figcaption></figure>
+          <figure class="f" style="--o:40% 50%"><img data-src="media/historia/ruta/sudamerica-04-suesca.webp" width="973" height="608" alt="Matías sobre las rocas de Suesca, con el valle de fondo" decoding="async"><figcaption class="stamp">Suesca, Colombia · 2013</figcaption></figure>
+          <figure class="f" style="--o:50% 60%"><img data-src="media/historia/ruta/sudamerica-06-villa-de-leyva.webp" width="1050" height="656" alt="Plaza de Villa de Leyva, Colombia, con el cerro de fondo" decoding="async"><figcaption class="stamp">Villa de Leyva, Colombia · 2013</figcaption></figure>
+          <figure class="f" style="--o:40% 40%"><img data-src="media/historia/ruta/sudamerica-03-cascada.webp" width="1120" height="700" alt="Matías con casco junto a una cascada en Ecuador" decoding="async"><figcaption class="stamp">Ecuador · 2014</figcaption></figure>
+          <figure class="f" style="--o:65% 50%"><img data-src="media/historia/ruta/sudamerica-07-caribe.webp" width="1075" height="672" alt="Playa con palmeras en el Caribe colombiano" decoding="async"><figcaption class="stamp">Caribe colombiano · 2013</figcaption></figure>
+          <figure class="f" style="--o:50% 45%"><img data-src="media/historia/ruta/sudamerica-05-nubes.webp" width="1120" height="700" alt="Matías en un cerro entre nubes, en Ecuador" decoding="async"><figcaption class="stamp">Ecuador · 2014</figcaption></figure>
+          <figure class="f" style="--o:35% 55%"><img data-src="media/historia/ruta/sudamerica-08-costa-ecuador.webp" width="1120" height="700" alt="Playa y bosque en la costa de Ecuador" decoding="async"><figcaption class="stamp">Costa de Ecuador · 2014</figcaption></figure>
+        </div><!-- /fotos 01 -->
         <div class="body"><span class="mono n">Parada 01 · Sudamérica</span><h3>Mochila al hombro</h3><p>Recorrí Sudamérica por tierra hasta Colombia. Ahí aprendí a moverme con poco y a preguntar todo.</p></div>
       </article>
       <article class="post" style="--r:1deg">
-        <div class="media"><div class="ill" style="background:radial-gradient(circle at 50% 120%,var(--gold) 0,var(--sun) 30%,#1c3f55 78%)"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 40l5-13a5 5 0 0 1 5-3h28a5 5 0 0 1 5 3l5 13v9H8z"/><path d="M8 40h48"/><circle cx="19" cy="49" r="5"/><circle cx="45" cy="49" r="5"/></svg></div></div>
+        <div class="media fotos" data-parada="02" role="group" aria-label="Fotos de los viajes a Canadá y Estados Unidos">
+          <figure class="f on" style="--o:45% 40%"><img src="media/historia/ruta/norteamerica-01-bodega-matias.webp" loading="lazy" width="1120" height="700" alt="Matías revisando ropa americana en la bodega de un proveedor en Toronto" decoding="async"><figcaption class="stamp">Toronto · 2015</figcaption></figure>
+          <figure class="f" data-d="9"><video data-vsrc="media/historia/ruta/norteamerica-00-bodega.mp4" data-poster="media/historia/ruta/norteamerica-00-bodega.jpg" muted loop playsinline preload="none" aria-label="Bodega del proveedor en Toronto: muros de fardos de ropa americana"></video><figcaption class="stamp">Bodega del proveedor · 2015</figcaption></figure>
+          <figure class="f" style="--o:50% 35%"><img data-src="media/historia/ruta/norteamerica-02-nueva-york.webp" width="1120" height="700" alt="Times Square de noche, Nueva York" decoding="async"><figcaption class="stamp">Times Square · 2015</figcaption></figure>
+          <figure class="f" style="--o:50% 40%"><img data-src="media/historia/ruta/norteamerica-05-chaqueta.webp" width="1120" height="700" alt="Matías mostrando una chaqueta en la bodega del proveedor" decoding="async"><figcaption class="stamp">Bodega · Toronto 2015</figcaption></figure>
+          <figure class="f" style="--o:60% 50%"><img data-src="media/historia/ruta/norteamerica-03-niagara.webp" width="1120" height="700" alt="Cataratas del Niágara" decoding="async"><figcaption class="stamp">Cataratas del Niágara · 2015</figcaption></figure>
+          <figure class="f" style="--o:50% 50%"><img data-src="media/historia/ruta/norteamerica-06-patines.webp" width="1120" height="700" alt="Caja con patines usados en la bodega del proveedor" decoding="async"><figcaption class="stamp">Toronto · 2015</figcaption></figure>
+          <figure class="f" style="--o:50% 30%"><img data-src="media/historia/ruta/norteamerica-04-toronto.webp" width="1120" height="700" alt="La torre CN de Toronto entre edificios" decoding="async"><figcaption class="stamp">Toronto · 2015</figcaption></figure>
+          <figure class="f" style="--o:40% 50%"><img data-src="media/historia/ruta/norteamerica-08-poleras.webp" width="1120" height="700" alt="Poleras americanas elegidas para la importadora" decoding="async"><figcaption class="stamp">Ropa americana · 2015</figcaption></figure>
+        </div><!-- /fotos 02 -->
         <div class="body"><span class="mono n">Parada 02 · Canadá y EE. UU.</span><h3>En auto, buscando ropa</h3><p>Arrendaba auto para encontrar proveedores de ropa americana. De esos viajes salió un proyecto entero.</p></div>
       </article>
       <article class="post" style="--r:-.8deg">
@@ -361,6 +404,43 @@ footer a{text-decoration:none}footer a:hover{color:var(--foam)}
   /* cada postal se endereza y respira al pasar por el centro */
   posts.forEach(function(p){gsap.fromTo(p,{scale:.92},{scale:1,ease:'none',scrollTrigger:{trigger:p,containerAnimation:anim,start:'left 90%',end:'center center',scrub:true}})});
   addEventListener('load',function(){ScrollTrigger.refresh()});
+  /* con teclado: al llegar a un botón de una postal, la ruta avanza hasta esa postal */
+  track.addEventListener('focusin',function(e){var p=e.target.closest('.post'),st=anim.scrollTrigger,kb=false;try{kb=e.target.matches(':focus-visible')}catch(x){}if(!p||!st||!kb)return;scrollTo(0,st.start+(st.end-st.start)*[].indexOf.call(posts,p)/(posts.length-1))});
+})();
+
+/* La ruta, paradas 01 y 02: varias fotos que pasan solas mientras se ven. Se pausan con el botón y se avanza tocando la foto. */
+(function(){
+  var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  [].forEach.call(document.querySelectorAll('.fotos'),function(c){
+    var figs=[].slice.call(c.querySelectorAll('.f')),n=figs.length,act=0,ped=0,visto=false,usuario=quieto;
+    if(n<2)return;
+    c.classList.add('quieta');
+    var sig=document.createElement('button');sig.type='button';sig.className='sig';sig.setAttribute('aria-label','Foto siguiente');
+    var ctl=document.createElement('div');ctl.className='ctl';
+    ctl.innerHTML='<button type="button" class="pp" aria-label="Pausar fotos" aria-pressed="false"><svg class="pausa" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="3" height="9" rx="1"/><rect x="7" y="1.5" width="3" height="9" rx="1"/></svg><svg class="play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 1.8v8.4L10.4 6z"/></svg></button><span class="segs" aria-hidden="true"></span>';
+    var pp=ctl.querySelector('.pp'),barra=ctl.querySelector('.segs');
+    var segs=figs.map(function(f,i){var s=document.createElement('span');s.className='seg'+(i?'':' on');if(f.dataset.d)s.style.setProperty('--d',f.dataset.d+'s');s.appendChild(document.createElement('i'));barra.appendChild(s);return s});
+    c.appendChild(sig);c.appendChild(ctl);
+    function corre(){return visto&&!usuario&&!document.hidden}
+    /* las fotos se piden de a una: la que se muestra y la que viene */
+    function carga(i){var f=figs[(i+n)%n],m=f.querySelector('img'),v=f.querySelector('video');if(m&&!m.getAttribute('src'))m.src=m.dataset.src;if(v&&!v.getAttribute('poster'))v.poster=v.dataset.poster;return f}
+    function video(i,on){var v=figs[i].querySelector('video');if(!v)return;if(on&&corre()){if(!v.getAttribute('src'))v.src=v.dataset.vsrc;v.play().catch(function(){})}else v.pause()}
+    function mostrar(k){if(k===act)return;var prev=act,v=figs[k].querySelector('video');act=k;
+      figs.forEach(function(f,i){f.classList.toggle('on',i===k);f.classList.toggle('sale',i===prev)});
+      segs.forEach(function(s,i){s.classList.toggle('hecho',i<k);s.classList.toggle('on',i===k)});
+      video(prev,false);if(v){try{v.currentTime=0}catch(x){}}video(k,true)}
+    function ir(k){k=(k+n)%n;ped=k;var m=carga(k).querySelector('img');carga(k+1);
+      (m&&m.decode?m.decode().catch(function(){}):Promise.resolve()).then(function(){if(ped===k)mostrar(k)})}
+    function estado(){var on=corre();c.classList.toggle('quieta',!on);pp.setAttribute('aria-pressed',String(usuario));video(act,on);if(on)carga(act+1)}
+    segs.forEach(function(s,i){s.firstChild.addEventListener('animationend',function(){if(i===act&&corre())ir(act+1)})});
+    sig.addEventListener('click',function(){ir(act+1)});
+    barra.addEventListener('click',function(e){var s=e.target.closest('.seg');if(s)ir(segs.indexOf(s))});
+    pp.addEventListener('click',function(){usuario=!usuario;estado()});
+    document.addEventListener('visibilitychange',estado);
+    /* corren solo con al menos un tercio de la postal a la vista */
+    if('IntersectionObserver' in window)new IntersectionObserver(function(es){visto=es[es.length-1].intersectionRatio>=.34;estado()},{threshold:.35}).observe(c);
+    else{visto=true;estado()}
+  });
 })();
 
 /* YouTube: se carga solo al tocar */
