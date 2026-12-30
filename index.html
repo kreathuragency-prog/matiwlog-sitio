@@ -2,456 +2,117 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MatiWlog · De mochilero a construir proyectos desde Pichilemu</title>
-<meta name="description" content="Soy Mati. Viajo desde los 22, grabo con dron y armo con IA lo que un proyecto chico necesita para atender mejor con menos pasos. Esta es la historia corta, contada desde Pichilemu.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matías Aguilera, MatiWlog: vuela por mi CV</title>
+<meta name="description" content="No sé programar y construí con inteligencia artificial mi propio sistema de reservas. Soy Matías Aguilera, desde Pichilemu, Chile. Trabajo en remoto en español, inglés y alemán.">
 <link rel="canonical" href="https://matiwlog.com/">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="theme-color" content="#0d161e">
-<meta property="og:title" content="MatiWlog · De mochilero a construir proyectos desde Pichilemu">
-<meta property="og:description" content="Viajes, dron e IA: la historia corta de Mati y los proyectos que nacieron en el camino.">
+<link rel="alternate" hreflang="es" href="https://matiwlog.com/">
+<link rel="alternate" hreflang="en" href="https://matiwlog.com/en/">
+<link rel="alternate" hreflang="de" href="https://matiwlog.com/de/">
+<link rel="alternate" hreflang="x-default" href="https://matiwlog.com/en/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Matías Aguilera", "alternateName": "MatiWlog", "url": "https://matiwlog.com/", "image": "https://matiwlog.com/sitio/mati-cara.webp", "description": "No sé programar y construí con inteligencia artificial mi propio sistema de reservas. Soy Matías Aguilera, desde Pichilemu, Chile. Trabajo en remoto en español, inglés y alemán.", "worksFor": {"@type": "Organization", "name": "Kreathur Agency", "url": "https://kreathur.agency"}, "address": {"@type": "PostalAddress", "addressLocality": "Pichilemu", "addressCountry": "CL"}, "knowsLanguage": ["es", "en", "de"], "sameAs": ["https://www.youtube.com/@MatiWlog", "https://www.instagram.com/matiwlog", "https://www.tiktok.com/@matiwlog", "https://kreathur.agency"]}</script>
+<script>(function(){var l=new URLSearchParams(location.search).get('lang');if(l==='en'||l==='de')location.replace('/'+l+'/'+location.hash);})();</script>
+<link rel="stylesheet" href="/sitio/vuelo.css">
+<script>(function(d,c){var m=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches,s=null;try{s=sessionStorage.getItem('vuelo')}catch(x){}if(!(c&&c.saveData)&&innerHeight>=460&&s!=='no'&&(!m||s==='si'))d.classList.add('vuelo')})(document.documentElement,navigator.connection)</script>
+<link rel="icon" href="/sitio/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="https://matiwlog.com/apple-touch-icon.png">
+<meta name="theme-color" content="#27436a">
+<meta property="og:title" content="Matías Aguilera, MatiWlog: vuela por mi CV">
+<meta property="og:description" content="No sé programar y construí con inteligencia artificial mi propio sistema de reservas. Soy Matías Aguilera, desde Pichilemu, Chile. Trabajo en remoto en español, inglés y alemán.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://matiwlog.com/">
 <meta property="og:locale" content="es_CL">
 <meta property="og:site_name" content="MatiWlog">
-<meta property="og:image" content="https://matiwlog.com/og-image.jpg">
+<meta property="og:image" content="https://matiwlog.com/sitio/og-es.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://matiwlog.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Matías Aguilera","alternateName":"MatiWlog","url":"https://matiwlog.com/","image":"https://matiwlog.com/assets/costa/img/mati-foto.jpg","jobTitle":"Creador de contenido y fundador de Kreathur","worksFor":{"@type":"Organization","name":"Kreathur Agency","url":"https://kreathur.agency"},"address":{"@type":"PostalAddress","addressLocality":"Pichilemu","addressCountry":"CL"},"sameAs":["https://www.youtube.com/@MatiWlog","https://www.instagram.com/matiwlog","https://tiktok.com/@matiwlog","https://kreathur.agency"]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="media/historia/hero-pichilemu.jpg">
-<style>
-:root{--sand:#f3e9d6;--sand-2:#e7d9bf;--ink:#0d161e;--ink-2:#142230;--sea:#0f3a4a;--sea-2:#1c6f7d;--foam:#9fe3dc;--sun:#f4a259;--gold:#ffd166;--coral:#ff6b57}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:"Instrument Sans",system-ui,sans-serif;background:var(--ink);color:var(--sand);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img,video{display:block;max-width:100%}
-a{color:inherit}
-.wrap{width:min(1180px,100% - 32px);margin:0 auto}
-.surf{font-family:Shrikhand,Georgia,serif;font-weight:400;letter-spacing:.005em;line-height:1.02}
-.mono{font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase}
-.cap{display:inline-flex;align-items:center;gap:.6rem;color:var(--foam)}
-.cap::before{content:"";width:26px;height:2px;background:currentColor;border-radius:2px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;border:1.5px solid transparent;transition:transform .2s,background .2s,border-color .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn-sun{background:var(--sun);color:var(--ink)}
-.btn-line{border-color:rgba(243,233,214,.5);color:var(--sand)}
-.btn-line:hover{border-color:var(--foam)}
-:focus-visible{outline:2px solid var(--foam);outline-offset:3px}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
-.rv.in{opacity:1;transform:none}
-
-/* nav */
-.nav{position:fixed;inset:0 0 auto 0;z-index:60;padding:14px 0;transition:background .3s,backdrop-filter .3s}
-.nav.solid{background:rgba(13,22,30,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
-.logo{display:flex;align-items:center;gap:.55rem;text-decoration:none;font-size:1.45rem}
-.logo svg{width:38px;height:38px;flex:none}
-.logo b{font-weight:400;color:var(--sand)}
-.logo b span{color:var(--gold)}
-.nav ul{display:flex;gap:1.6rem;list-style:none;font-size:.92rem}
-.nav ul a{text-decoration:none;opacity:.85}
-.nav ul a:hover{opacity:1;color:var(--foam)}
-.nav .btn{padding:.6rem 1.1rem;font-size:.86rem}
-@media (max-width:860px){.nav ul{display:none;position:absolute;top:100%;left:16px;right:16px;flex-direction:column;gap:0;padding:.4rem;border-radius:18px;background:rgba(13,22,30,.96);border:1px solid rgba(243,233,214,.15)}.nav ul.on{display:flex}.nav ul a{display:block;padding:.85rem 1rem;font-size:1rem}.menu{display:grid}}
-.menu{display:none;place-items:center;width:44px;height:44px;margin-left:auto;border-radius:50%;border:1.5px solid rgba(243,233,214,.4);background:rgba(13,22,30,.5);color:var(--sand);font-size:1.1rem;cursor:pointer}
-
-/* hero */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;padding:120px 0 72px}
-.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,22,30,.35) 0%,rgba(13,22,30,.15) 35%,rgba(13,22,30,.86) 82%,var(--ink) 100%)}
-.hero .wrap{position:relative;z-index:2}
-.hero .coord{color:var(--sand);opacity:.85;margin-bottom:1rem}
-.hero h1{font-size:clamp(2.6rem,min(8.4vw,9.5vh),5.6rem);max-width:15ch;text-shadow:0 6px 30px rgba(0,0,0,.35)}
-.hero h1 em{font-style:normal;color:var(--gold)}
-.hero p.lead{max-width:56ch;margin-top:1.3rem;font-size:clamp(1rem,2.2vw,1.18rem);color:rgba(243,233,214,.9)}
-.hero .cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
-.hero .yo{display:inline-flex;align-items:center;gap:.6rem;margin-bottom:1.2rem;padding:.35rem .9rem .35rem .35rem;border-radius:999px;background:rgba(13,22,30,.55);backdrop-filter:blur(8px);font-size:.85rem}
-.hero .yo img{width:34px;height:34px;border-radius:50%;object-fit:cover}
-.hero .yo i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 4px rgba(74,222,128,.2)}
-.scrollhint{position:absolute;z-index:2;left:50%;bottom:18px;transform:translateX(-50%);opacity:.7}@media (max-width:760px){.scrollhint{display:none}}
-
-/* capítulo */
-.chap{padding:clamp(4.5rem,10vw,8rem) 0}
-.chap h2{font-size:clamp(2.1rem,6vw,4rem);margin:.8rem 0 1rem;max-width:18ch}
-.chap h2 em{font-style:normal;color:var(--gold)}
-.chap .intro{max-width:60ch;color:rgba(243,233,214,.82);font-size:1.05rem}
-
-/* la ruta: scroll horizontal fijado */
-.ruta{position:relative;background:linear-gradient(180deg,var(--ink) 0%,#10263a 100%);overflow:hidden}
-.ruta .head{padding:clamp(4.5rem,9vw,7rem) 0 1.4rem}
-.ruta .pin{position:relative;height:100svh;display:flex;flex-direction:column;justify-content:center}
-.track{display:flex;gap:clamp(18px,3vw,36px);padding:0 calc((100vw - min(82vw,560px))/2);will-change:transform}
-.post{flex:none;width:min(82vw,560px);border-radius:22px;background:var(--sand);color:var(--ink);overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.4);transform:rotate(var(--r,0deg));position:relative}
-.post .media{position:relative;aspect-ratio:16/10;background:var(--ink-2);overflow:hidden}
-.post .media video,.post .media img{width:100%;height:100%;object-fit:cover}
-/* paradas con varias fotos: pasan solas, con acercamiento lento y barras de avance */
-.fotos .f{position:absolute;inset:0;margin:0;opacity:0;transition:opacity 1.1s ease}
-.fotos .f.on{opacity:1;z-index:2}
-.fotos .f.sale{opacity:1;z-index:1;transition:none}
-.fotos .f img,.fotos .f video{display:block}
-.fotos .f img{transform-origin:var(--o,50% 50%)}
-.fotos .f.on img,.fotos .f.sale img{animation:kb 7s linear both}
-@keyframes kb{to{transform:scale(1.08)}}
-.fotos .sig{position:absolute;inset:0;z-index:3;width:100%;margin:0;padding:0;border:0;background:none;cursor:pointer}
-.fotos .sig:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
-.fotos .ctl{position:absolute;left:0;right:0;bottom:0;z-index:4;display:flex;align-items:center;gap:10px;padding:26px 12px 7px;background:linear-gradient(rgba(13,22,30,0),rgba(13,22,30,.55));pointer-events:none}
-.fotos .ctl>*{pointer-events:auto}
-.fotos .pp{flex:none;display:grid;place-items:center;width:30px;height:30px;padding:0;border:1px solid rgba(243,233,214,.5);border-radius:50%;background:rgba(13,22,30,.55);color:var(--sand);cursor:pointer}
-.fotos .pp svg{width:12px;height:12px;fill:currentColor}
-.fotos .pp .play,.fotos .pp[aria-pressed=true] .pausa{display:none}
-.fotos .pp[aria-pressed=true] .play{display:block}
-.fotos .pp:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
-.fotos .segs{flex:1;display:flex;gap:4px}
-.fotos .seg{flex:1;position:relative;height:24px;cursor:pointer}
-.fotos .seg::before,.fotos .seg i{content:"";position:absolute;left:0;right:0;top:50%;height:3px;margin-top:-1.5px;border-radius:3px}
-.fotos .seg::before{background:rgba(243,233,214,.35)}
-.fotos .seg i{background:var(--sand);transform:scaleX(0);transform-origin:left center}
-.fotos .seg.hecho i{transform:none}
-.fotos .seg.on i{animation:llena var(--d,4.2s) linear both}
-@keyframes llena{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-.fotos.quieta .f img,.fotos.quieta .seg.on i{animation-play-state:paused}
-@media (prefers-reduced-motion:reduce){.fotos .f{transition-duration:.25s}.fotos .f.on img,.fotos .f.sale img{animation:none}}
-.post .body{padding:1.1rem 1.25rem 1.3rem;display:grid;gap:.35rem}
-.post .n{color:var(--sea-2)}
-.post h3{font-family:Shrikhand,Georgia,serif;font-weight:400;font-size:clamp(1.5rem,3.6vw,2rem);line-height:1.05}
-.post p{font-size:.95rem;color:#2c3a44}
-.post .stamp{position:absolute;right:14px;top:14px;z-index:2;padding:.35rem .6rem;border:2px dashed rgba(13,22,30,.55);border-radius:8px;background:rgba(243,233,214,.88);color:var(--ink);font:500 .62rem "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;transform:rotate(6deg)}
-.rail{position:relative;height:56px;margin-top:clamp(18px,4vh,36px)}
-.rail::before{content:"";position:absolute;left:16px;right:16px;top:30px;height:3px;background:repeating-linear-gradient(90deg,rgba(243,233,214,.55) 0 14px,transparent 14px 22px)}
-.rail .tren{position:absolute;top:2px;left:16px;width:64px;transform:translateX(0);will-change:transform;color:var(--gold)}
-.rail .km{position:absolute;right:16px;top:40px;color:rgba(243,233,214,.6)}
-@media (prefers-reduced-motion:reduce){.ruta .pin{height:auto;padding-bottom:3rem}.track{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:1rem}.post{scroll-snap-align:center}.rail{display:none}}
-.ruta.sinpin .pin{height:auto;padding-bottom:3rem}.ruta.sinpin .track{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:1rem}.ruta.sinpin .post{scroll-snap-align:center}.ruta.sinpin .rail{display:none}
-
-/* proyectos */
-.proy{background:var(--sand);color:var(--ink)}
-.proy .cap{color:var(--sea-2)}
-.proy .intro{color:#34434e}
-.proy h2 em{color:var(--coral)}
-.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:2.6rem}
-.pcard{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 18px 40px rgba(13,22,30,.12);text-decoration:none;color:inherit;transition:transform .3s}
-.pcard:hover{transform:translateY(-6px)}
-.pcard .media{aspect-ratio:16/10;background:var(--ink-2);overflow:hidden}
-.pcard .media img,.pcard .media video{width:100%;height:100%;object-fit:cover}
-.pcard .body{padding:1.2rem 1.3rem 1.4rem;display:grid;gap:.45rem;flex:1}
-.pcard h3{font-family:Shrikhand,Georgia,serif;font-weight:400;font-size:1.45rem;line-height:1.1}
-.pcard p{font-size:.95rem;color:#34434e}
-.pcard .go{margin-top:auto;padding-top:.6rem;font-weight:600;color:var(--sea-2)}
-.pcard small{color:#5b6973;font-size:.8rem}
-@media (max-width:900px){.pgrid{grid-template-columns:1fr}}
-
-/* hoy */
-.hoy .g{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(1.6rem,4vw,3.6rem);align-items:center}
-.hoy .foto{position:relative;border-radius:26px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.45)}
-.hoy .foto img{width:100%;aspect-ratio:16/10;object-fit:cover}
-.hoy .foto figcaption{position:absolute;left:12px;bottom:12px;padding:.35rem .65rem;border-radius:999px;background:rgba(13,22,30,.78);font-size:.72rem}
-.tira{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
-.tira img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px;opacity:.9}
-.tres{display:grid;gap:12px;margin-top:1.6rem}
-.tres a{display:flex;align-items:center;gap:1rem;padding:1rem 1.1rem;border-radius:18px;background:rgba(255,255,255,.05);border:1.5px solid rgba(255,255,255,.12);text-decoration:none;transition:border-color .2s,background .2s}
-.tres a:hover{border-color:var(--foam);background:rgba(255,255,255,.08)}
-.tres .ic{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--sea);color:var(--foam);font-size:1.3rem}
-.tres b{display:block}
-.tres span{font-size:.88rem;color:rgba(243,233,214,.72)}
-@media (max-width:900px){.hoy .g{grid-template-columns:1fr}}
-
-/* youtube */
-.yt{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:2rem}
-.yt button{position:relative;border:0;padding:0;border-radius:16px;overflow:hidden;aspect-ratio:16/9;background:#000;cursor:pointer;color:#fff}
-.yt img{width:100%;height:100%;object-fit:cover;opacity:.85;transition:opacity .2s,transform .4s}
-.yt button:hover img{opacity:1;transform:scale(1.04)}
-.yt button::after{content:"";position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:rgba(244,162,89,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5v14l11-7z' fill='%230d161e'/%3E%3C/svg%3E") center/26px no-repeat}
-.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-@media (max-width:760px){.yt{grid-template-columns:1fr}.yt button:nth-child(n+3){display:none}}
-
-/* gratis */
-.free{background:var(--sea);}
-.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:2rem}
-.fgrid a{display:grid;gap:.35rem;padding:1.3rem;border-radius:20px;background:rgba(13,22,30,.35);border:1.5px solid rgba(159,227,220,.25);text-decoration:none}
-.fgrid a:hover{border-color:var(--foam)}
-.fgrid b{font-size:1.05rem}
-.fgrid span{font-size:.9rem;color:rgba(243,233,214,.75)}
-.fgrid em{font-style:normal;font-weight:600;color:var(--gold);margin-top:.3rem}
-@media (max-width:760px){.fgrid{grid-template-columns:1fr}}
-
-/* contacto */
-.contact .g{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:start}
-.contact form{display:grid;gap:12px}
-.contact label{display:grid;gap:.35rem;font-size:.85rem;color:rgba(243,233,214,.8)}
-.contact input,.contact textarea{width:100%;padding:.9rem 1rem;border-radius:14px;border:1.5px solid rgba(243,233,214,.25);background:rgba(255,255,255,.05);color:var(--sand);font:inherit;font-size:1rem}
-.contact textarea{min-height:110px;resize:vertical}
-.contact input:focus,.contact textarea:focus{outline:none;border-color:var(--foam)}
-.contact .nota{font-size:.82rem;color:rgba(243,233,214,.6)}
-@media (max-width:860px){.contact .g{grid-template-columns:1fr}}
-footer{margin-top:4rem;padding:1.6rem 0 6rem;border-top:1px solid rgba(243,233,214,.14);display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;font-size:.86rem;color:rgba(243,233,214,.7)}
-footer a{text-decoration:none}footer a:hover{color:var(--foam)}
-.eco{display:flex;flex-wrap:wrap;gap:.5rem 1.2rem}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-</style>
-<noscript><style>.rv{opacity:1;transform:none}</style></noscript>
-<!-- Analítica propia (Umami, sin cookies) -->
+<link rel="preload" as="font" type="font/woff2" href="/sitio/shrikhand.woff2" crossorigin>
+<link rel="stylesheet" href="/sitio/sitio.css">
 <script defer src="https://analytics.kreathur.agency/script.js" data-website-id="b46c27ed-659f-4b1c-bff2-28f5792f7e93" data-domains="matiwlog.com,www.matiwlog.com"></script>
-<script>document.addEventListener("click",function(e){var a=e.target&&e.target.closest?e.target.closest("a[href]"):null;if(!a||!window.umami)return;var h=a.getAttribute("href")||"",t=/wa\.me|whatsapp\.com/i.test(h)?"whatsapp":/^tel:/i.test(h)?"llamada":/^mailto:/i.test(h)?"email":null;if(t)window.umami.track(t,{destino:h.split("?")[0].slice(0,80),pagina:location.pathname});},true);</script>
-<!-- IDIOMAS · inicio -->
-<script>!function(){try{var d=document,h=d.documentElement,m=/[?&]lang=(en|de|pt)(&|$)/.exec(location.search),l=m?m[1]:/[?&]lang=es(&|$)/.test(location.search)?"es":localStorage.getItem("kr-idioma");if(/^(en|de|pt)$/.test(l||"")){h.setAttribute("data-kr-idioma",l);h.className+=" kri-espera";var s=d.createElement("script");s.src="/idiomas/textos/"+l+".js?v=20261112";s.async=!0;s.setAttribute("data-kri-textos",l);d.head.appendChild(s);setTimeout(function(){h.className=h.className.replace(" kri-espera","")},3000)}}catch(e){}}()</script>
-<style>.kri-espera body{opacity:0}</style>
-<script src="/idiomas/idiomas.js?v=20261205" async></script>
-<!-- IDIOMAS · fin -->
 </head>
 <body>
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="marca" viewBox="0 0 64 64"><defs><linearGradient id="mg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd166"/><stop offset="1" stop-color="#ff6b57"/></linearGradient><clipPath id="mc"><circle cx="32" cy="29.5" r="20"/></clipPath></defs><g clip-path="url(#mc)"><rect x="10" y="9" width="44" height="42" fill="url(#mg)"/><rect x="10" y="32.7" width="44" height="2.5" fill="#0d161e"/><rect x="10" y="38.2" width="44" height="3.2" fill="#0d161e"/><rect x="10" y="44.5" width="44" height="4" fill="#0d161e"/></g><path d="M0 50.5q5.3-6 10.6 0t10.7 0 10.6 0 10.7 0 10.6 0 10.8 0V64H0z" fill="#9fe3dc"/></symbol>
-</svg>
-
-<nav class="nav" id="nav"><div class="wrap">
-  <a class="logo surf" href="#inicio" aria-label="MatiWlog, inicio"><svg aria-hidden="true"><use href="#marca"/></svg><b>Mati<span>W</span>log</b></a>
-  <button class="menu" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">☰</button>
-  <ul id="menu"><li><a href="#ruta">La ruta</a></li><li><a href="#proyectos">Proyectos</a></li><li><a href="#hoy">Hoy</a></li><li><a href="#portafolio">Portafolio</a></li><li><a href="#gratis">Gratis</a></li></ul>
-  <a class="btn btn-sun" href="#contacto">Conversemos</a>
-</div></nav>
-
-<header class="hero" id="inicio">
-  <img class="poster" src="media/historia/hero-pichilemu.jpg" alt="" fetchpriority="high">
-  <video src="media/historia/hero-pichilemu.mp4" poster="media/historia/hero-pichilemu.jpg" muted loop playsinline autoplay preload="metadata" aria-hidden="true"></video>
-  <div class="wrap">
-    <div class="yo"><img src="media/historia/mati-ia-micro-2.webp" alt="Mati" style="object-position:50% 18%;object-fit:cover"><i></i>Mati · disponible para proyectos</div>
-    <p class="mono coord">34.39° S · 72.00° O · Pichilemu, Chile</p>
-    <h1 class="surf">De mochilero a construir <em>proyectos</em> desde Pichilemu.</h1>
-    <p class="lead">Soy Mati. Viajo desde los 22, llevo casi 20 años haciendo webs y campañas, grabo con dron y hoy armo con IA lo que un proyecto chico necesita para atender mejor con menos pasos. Esta es la historia corta.</p>
-    <div class="cta"><a class="btn btn-sun" href="#ruta">Empieza el viaje ↓</a><a class="btn btn-line" href="#portafolio">Ver el portafolio</a></div>
-  </div>
-  <span class="scrollhint mono">Desliza</span>
+<a class="saltar" href="#aporte">Saltar al contenido</a>
+<div class="aviso" id="aviso" hidden><a href="/en/" lang="en" hidden>Read this page in English</a><a href="/de/" lang="de" hidden>Diese Seite auf Deutsch lesen</a></div>
+<header class="barra aire">
+<a class="marca" href="/"><img src="/sitio/logo.svg" alt="" width="38" height="38">MatiWlog</a>
+<nav aria-label="Menú"><a href="#ruta">La ruta</a><a href="#pichiverso">Pichiverso</a><a href="#proyectos">Mis sistemas</a><a href="#aporte">Lo que aporto</a><a href="#cv">CV</a><a href="#videos">Videos</a><a href="#gratis">Guías</a></nav>
+<div class="idiomas" role="group" aria-label="Idioma"><a href="/" lang="es" hreflang="es" aria-label="Español" aria-current=page>ES</a><a href="/en/" lang="en" hreflang="en" aria-label="English">EN</a><a href="/de/" lang="de" hreflang="de" aria-label="Deutsch">DE</a></div>
+<a class="boton" href="#contacto">Escríbeme</a>
+<details class="menu"><summary aria-label="Menú"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><div><a href="#ruta">La ruta</a><a href="#pichiverso">Pichiverso</a><a href="#proyectos">Mis sistemas</a><a href="#aporte">Lo que aporto</a><a href="#cv">CV</a><a href="#videos">Videos</a><a href="#gratis">Guías</a><a href="#contacto">Escríbeme</a></div></details>
 </header>
+<main id="contenido">
+<div class="vuelo-pista" id="pista" data-base="/sitio/v/" data-n="162" data-nm="115">
+<span class="ancla" id="inicio" style="--y:0"></span><span class="ancla" id="ruta" style="--y:6.9"></span><span class="ancla" id="pichilemu" style="--y:18.4"></span><span class="ancla" id="pichiverso" style="--y:21.4"></span><span class="ancla" id="proyectos" style="--y:25.95"></span><span class="ancla" id="bots" style="--y:29.15"></span><span class="ancla" id="plani" style="--y:32.55"></span>
+<div class="escena">
+<section class="capa playa" data-capa="playa">
+<canvas id="lienzo" aria-hidden="true"></canvas>
+<div class="marco-video" role="img" aria-label="Matías parado en una playa de Dinamarca, junto a su auto y su tabla de surf, mirando a su dron"><video class="fondo f-hero" muted loop playsinline autoplay aria-hidden="true" tabindex="-1"><source src="/sitio/v/hero-d.mp4" type="video/mp4" media="(min-aspect-ratio:85/100)"><source src="/sitio/v/hero-m.mp4" type="video/mp4"></video></div>
+<div class="sombra"></div>
+<div class="titular"><h1>No sé programar. Igual construí mi propio sistema de reservas.</h1><p>Soy Matías Aguilera. Súbete a mi dron: te llevo de esta playa hasta adentro de lo que he construido.</p><div class="botones"><button class="boton" type="button" id="despegar"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M4 5h12M24 5h12M10 5v6M30 5v6M10 11l7 3M30 11l-7 3M15 12h10l2 5-3 3h-8l-3-3z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Despegar</button><a class="enlace" href="#contacto">Trabajemos juntos</a><button type="button" class="modo con" data-modo="si" hidden>Volver al vuelo</button></div></div>
+<div class="caps"><p class="cap">Ese soy yo, con mi dron.</p><p class="cap">Siempre parto sin saber.</p><p class="cap">Pregunto, pruebo y sigo hasta que funciona.</p><p class="cap">Así ha sido el camino.</p></div>
+</section>
+<section class="capa ruta" data-capa="ruta"><div class="cielo" aria-hidden="true"><b></b><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><h2>La ruta</h2><ol class="paradas"><li class="parada nube" data-n="0"><div class="txt"><p class="ano">31 países</p><h3>A dedo, en tren y en una van</h3><p>De cada uno volví con algo que hoy uso para trabajar: preguntar, negociar y resolver con lo que hay.</p><p class="toca">Toca cualquier foto y se abre en mi Instagram.</p></div><div class="fotos"><a class="foto m1" href="https://www.instagram.com/matiwlog/" target="_blank" rel="noopener"><img src="/sitio/v/paris.webp" width="480" height="537" alt="Matías con su mochila frente a la torre Eiffel" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>París<span class="sr">, Ver en Instagram</span></span></a><a class="foto m2" href="https://www.instagram.com/matiwlog/" target="_blank" rel="noopener"><img src="/sitio/v/suazilandia.webp" width="360" height="198" alt="Roca Sibebe, en Suazilandia" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Suazilandia<span class="sr">, Ver en Instagram</span></span></a><a class="foto m3" href="https://www.instagram.com/matiwlog/" target="_blank" rel="noopener"><img src="/sitio/v/sanmarino.webp" width="480" height="345" alt="Matías en un mirador de San Marino" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>San Marino<span class="sr">, Ver en Instagram</span></span></a><a class="foto m4" href="https://www.instagram.com/matiwlog/" target="_blank" rel="noopener"><img src="/sitio/v/irlanda.webp" width="410" height="383" alt="La costa cerca de Dublín" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Irlanda<span class="sr">, Ver en Instagram</span></span></a><a class="foto m5" href="https://www.instagram.com/matiwlog/" target="_blank" rel="noopener"><img src="/sitio/v/pascua.webp" width="360" height="198" alt="Una ola en Isla de Pascua" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Isla de Pascua<span class="sr">, Ver en Instagram</span></span></a><a class="foto m6" href="https://www.instagram.com/matiwlog/" target="_blank" rel="noopener"><img src="/sitio/v/eslovenia.webp" width="480" height="345" alt="Haciendo dedo en Eslovenia, rumbo a Liubliana" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Eslovenia<span class="sr">, Ver en Instagram</span></span></a><a class="foto m7" href="https://www.instagram.com/p/CPbkEHACBf6/" target="_blank" rel="noopener"><img src="/sitio/v/cartagena.webp" width="760" height="507" alt="La torre del Reloj, en Cartagena de Indias" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Cartagena<span class="sr">, Ver en Instagram</span></span></a><a class="foto m8" href="https://www.instagram.com/p/CXelzuQMmkx/" target="_blank" rel="noopener"><img src="/sitio/v/ohrid.webp" width="640" height="640" alt="Matías en una calle de Ohrid, en Macedonia" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Ohrid<span class="sr">, Ver en Instagram</span></span></a></div></li><li class="parada" data-n="1"><div class="txt"><p class="ano">Perú</p><h3>2014, por los Andes</h3><p>Con la mochila hasta Machu Picchu. La llama me miró así de cerca.</p></div><div class="fotos"><a class="foto a" href="https://www.instagram.com/p/CPbRhbGiaTm/" target="_blank" rel="noopener"><img src="/sitio/v/peru.webp" width="1000" height="667" alt="Machu Picchu entre las nubes" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Machu Picchu<span class="sr">, Ver en Instagram</span></span></a><a class="foto d" href="https://www.instagram.com/p/CPYykbfiyOM/" target="_blank" rel="noopener"><img src="/sitio/v/peru-yo.webp" width="640" height="640" alt="Matías sentado frente a las ruinas de Machu Picchu" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg><span class="sr">Ver en Instagram</span></span></a><a class="foto b" href="https://www.instagram.com/p/CPbRhbGiaTm/" target="_blank" rel="noopener"><img src="/sitio/v/llama.webp" width="760" height="507" alt="Matías cara a cara con una llama" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg><span class="sr">Ver en Instagram</span></span></a></div></li><li class="parada" data-n="2"><div class="txt"><p class="ano">Ecuador y Colombia</p><h3>Por tierra hasta el Caribe</h3><p>Aprendí a moverme con poco y a preguntar todo.</p></div><div class="fotos"><a class="foto a" href="https://www.instagram.com/p/CP6I-tYCKtz/" target="_blank" rel="noopener"><img src="/sitio/v/colombia.webp" width="900" height="599" alt="Matías mirando un valle verde en Colombia" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Colombia<span class="sr">, Ver en Instagram</span></span></a><a class="foto b" href="https://www.instagram.com/p/CPXQ3muC1yc/" target="_blank" rel="noopener"><img src="/sitio/v/ecuador.webp" width="860" height="537" alt="Matías bajando en rapel por una cascada en Baños, Ecuador" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Baños, Ecuador<span class="sr">, Ver en Instagram</span></span></a></div></li><li class="parada" data-n="3"><div class="txt"><p class="ano">Canadá</p><h3>2015, bodegas y contenedores</h3><p>Entré a las bodegas a buscar proveedores, negocié en persona y coordiné contenedores hasta Chile.</p></div><div class="fotos"><a class="foto c" href="https://www.instagram.com/matiwlog/" target="_blank" rel="noopener"><img src="/sitio/v/toronto.webp" width="540" height="960" alt="La torre CN de Toronto a contraluz" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Toronto<span class="sr">, Ver en Instagram</span></span></a><a class="foto b" href="https://www.instagram.com/matiwlog/" target="_blank" rel="noopener"><img src="/sitio/v/niagara.webp" width="1120" height="600" alt="Las cataratas del Niágara" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Niágara<span class="sr">, Ver en Instagram</span></span></a><a class="foto d" href="https://www.instagram.com/matiwlog/" target="_blank" rel="noopener"><img src="/sitio/v/bodega.webp" width="960" height="540" alt="Ropa por revisar en la bodega de un proveedor en Canadá" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>La bodega<span class="sr">, Ver en Instagram</span></span></a></div></li><li class="parada" data-n="4"><div class="txt"><p class="ano">Estados Unidos</p><h3>En auto por el oeste</h3><p>De Hollywood a un pueblo fantasma en Arizona, con autos que llevan décadas parados.</p></div><div class="fotos"><a class="foto a" href="https://www.instagram.com/p/CWkmf0Ush34/" target="_blank" rel="noopener"><img src="/sitio/v/fantasma.webp" width="900" height="683" alt="Autos antiguos y casas de madera en un pueblo fantasma de Arizona" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Pueblo fantasma<span class="sr">, Ver en Instagram</span></span></a><a class="foto b" href="https://www.instagram.com/p/CQx2FkOM3nA/" target="_blank" rel="noopener"><img src="/sitio/v/hollywood.webp" width="760" height="669" alt="Matías en el Paseo de la Fama, en Hollywood" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Hollywood<span class="sr">, Ver en Instagram</span></span></a><a class="foto d" href="https://www.instagram.com/p/CWkmf0Ush34/" target="_blank" rel="noopener"><img src="/sitio/v/oro.webp" width="620" height="620" alt="Una aplanadora antigua en el pueblo fantasma" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg><span class="sr">Ver en Instagram</span></span></a></div></li><li class="parada" data-n="5"><div class="txt"><p class="ano">Los Balcanes</p><h3>Con carpa y sin reserva</h3><p>Albania, Macedonia, Bulgaria y Rumania. Hay hostales baratos, pero acampar frente al mar Negro es gratis.</p></div><div class="fotos"><a class="foto e" href="https://www.instagram.com/p/CWvwxIBMgLt/" target="_blank" rel="noopener"><img src="/sitio/v/arco.webp" width="900" height="900" alt="Un arco de roca sobre el mar en Tyulenovo, Bulgaria" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Tyulenovo, Bulgaria<span class="sr">, Ver en Instagram</span></span></a><a class="foto d" href="https://www.instagram.com/p/DBFZDneIDTp/" target="_blank" rel="noopener"><img src="/sitio/v/acantilado.webp" width="760" height="760" alt="Tres mochileros mirando la costa de Bulgaria" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg><span class="sr">Ver en Instagram</span></span></a></div></li><li class="parada" data-n="6"><div class="txt"><p class="ano">Sudáfrica</p><h3>Cuatro amigos y un auto</h3><p>De Johannesburgo a Ciudad del Cabo, con paradas en Coffee Bay y Jeffreys Bay.</p></div><div class="fotos"><a class="foto a" href="https://www.instagram.com/p/C_Eti7-oq30/" target="_blank" rel="noopener"><video muted loop playsinline preload="none" poster="/sitio/v/hole.webp" width="640" height="356" role="img" aria-label="La costa de Coffee Bay, en Sudáfrica"><source src="/sitio/v/hole.mp4" type="video/mp4"></video><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Coffee Bay<span class="sr">, Ver en Instagram</span></span></a><a class="foto b" href="https://www.instagram.com/p/CWnLWDwMcWb/" target="_blank" rel="noopener"><img src="/sitio/v/jbay.webp" width="900" height="630" alt="Una ola larga en Jeffreys Bay" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Jeffreys Bay<span class="sr">, Ver en Instagram</span></span></a><a class="foto d" href="https://www.instagram.com/p/CWnLWDwMcWb/" target="_blank" rel="noopener"><img src="/sitio/v/carpa.webp" width="640" height="640" alt="La carpa bajo un árbol frente al mar" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg><span class="sr">Ver en Instagram</span></span></a></div></li><li class="parada" data-n="7"><div class="txt"><p class="ano">Europa</p><h3>De ciudad en ciudad</h3><p>En tren, a dedo y a pie. En cada país, otro idioma y otra forma de hacer las cosas.</p></div><div class="fotos"><a class="foto e" href="https://www.instagram.com/p/CWGNLx9sVXn/" target="_blank" rel="noopener"><img src="/sitio/v/amsterdam.webp" width="800" height="800" alt="Un canal de Ámsterdam con flores en primer plano" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Ámsterdam<span class="sr">, Ver en Instagram</span></span></a><a class="foto b" href="https://www.instagram.com/p/CQVuYPjtkEF/" target="_blank" rel="noopener"><img src="/sitio/v/florencia.webp" width="480" height="345" alt="La plaza de la Señoría, en Florencia" loading="lazy" decoding="async"><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Florencia<span class="sr">, Ver en Instagram</span></span></a></div></li><li class="parada" data-n="8"><div class="txt"><p class="ano">Brasil</p><h3>2022, con mi dron</h3><p>Mirar un lugar desde arriba cambia cómo lo cuentas.</p></div><div class="fotos"><a class="foto a" href="https://www.instagram.com/p/DSTtkXsEw0l/" target="_blank" rel="noopener"><video muted loop playsinline preload="none" poster="/sitio/v/brasil.webp" width="860" height="484" role="img" aria-label="Playa de Prainha, en Brasil, vista desde el dron"><source src="/sitio/v/brasil.mp4" type="video/mp4"></video><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Arraial do Cabo<span class="sr">, Ver en Instagram</span></span></a></div></li><li class="parada" data-n="9"><div class="txt"><p class="ano">Alemania</p><h3>2023, una van oxidada</h3><p>No sabía de mecánica. Pregunté, me ayudaron y la convertí en casa rodante.</p></div><div class="fotos"><a class="foto a" href="https://www.instagram.com/p/C-ckKPdMeEB/" target="_blank" rel="noopener"><video muted loop playsinline preload="none" poster="/sitio/v/van.webp" width="860" height="484" role="img" aria-label="Matías sentado en su van en Alemania, con los muebles de madera a medio armar"><source src="/sitio/v/van.mp4" type="video/mp4"></video><span class="rot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Mi van<span class="sr">, Ver en Instagram</span></span></a></div></li><li class="parada" data-n="10"><div class="txt"><p class="ano">Pichilemu</p><h3>Lo que fundé al volver</h3><p>Lilafken Apart, un alojamiento a una cuadra del mar. Pichilemu Online, la guía del pueblo. Y el Pichiverso, que viene ahora.</p></div><div class="fotos"><a class="foto a" href="https://lilafken.com" target="_blank" rel="noopener"><img src="/sitio/lilafken-web.webp" width="900" height="545" alt="La web de Lilafken Apart" loading="lazy" decoding="async"><span class="rot">Lilafken Apart<span class="sr">, Abrir el sitio</span></span></a><a class="foto b" href="https://pichilemuonline.cl" target="_blank" rel="noopener"><img src="/sitio/web-pichilemuonline.webp" width="900" height="545" alt="La web de Pichilemu Online" loading="lazy" decoding="async"><span class="rot">Pichilemu Online<span class="sr">, Abrir el sitio</span></span></a><a class="foto g" href="https://pichilemuonline.cl" target="_blank" rel="noopener"><video muted loop playsinline preload="none" poster="/sitio/v/gaviota.webp" width="432" height="768" role="img" aria-label="Una gaviota se roba la escena en el Pichiverso"><source src="/sitio/v/gaviota.mp4" type="video/mp4"></video><span class="rot">Pichiverso<span class="sr">, Abrir el sitio</span></span></a></div></li></ol></section>
+<section class="capa pichi" data-capa="pichi"><div class="marco-video" role="img" aria-label="Punta de Lobos, en Pichilemu, vista desde el dron"><video class="fondo f-pichi" muted loop playsinline preload=none aria-hidden="true" tabindex="-1"><source src="/sitio/v/pichi-d.mp4" type="video/mp4" media="(min-aspect-ratio:85/100)"><source src="/sitio/v/pichi-m.mp4" type="video/mp4"></video></div><div class="sombra"></div><div class="txt"><h2>Pichilemu, hoy</h2><p>Vivo en la costa de Chile y trabajo en remoto. Lo que aprendí afuera lo probé acá, en un alojamiento de 13 departamentos.</p><p>Y mira lo que hice con este pueblo.</p></div></section>
+<section class="capa verso" data-capa="verso"><a class="ventana" href="https://pichilemuonline.cl" target="_blank" rel="noopener" aria-label="Punta de Lobos, primero filmada con el dron y después dentro del videojuego. Ir a Pichilemu Online"><span class="marco-video"><video class="fondo f-verso" muted loop playsinline preload=none aria-hidden="true" tabindex="-1"><source src="/sitio/v/verso-d.mp4" type="video/mp4" media="(min-aspect-ratio:85/100)"><source src="/sitio/v/verso-m.mp4" type="video/mp4"></video></span></a><div class="sombra"></div>
+<div class="corte" aria-hidden="true"><span>El pueblo</span><i></i><span>El juego</span></div>
+<div class="txt paso1"><h2>Pichiverso</h2><p>Convertí el pueblo de mi madre en un videojuego que convive con la realidad. Nació de las tomas de mi dron.</p><a class="enlace" href="https://pichilemuonline.cl" target="_blank" rel="noopener">Ir a Pichilemu Online</a></div>
+<div class="tienda"><div class="txt paso2"><h3>Comprar en línea ya no es mirar una lista</h3><p>Caminas por Pichilemu, encuentras el local y entras. Adentro está su tienda en línea, con sus productos y reservas de verdad.</p><div class="botones"><a class="boton" href="https://pichilemuonline.cl" target="_blank" rel="noopener">Ir a Pichilemu Online</a><span>Hoy está en prueba, con invitación.</span></div><p class="vende">¿Tu ciudad o tu marca en un videojuego propio, con tus tiendas adentro? <a href="#contacto">Hablemos</a></p></div>
+<div class="locales dosl"><a class="local" href="https://pichilemuonline.cl" target="_blank" rel="noopener"><img src="/sitio/v/lil-entrada.webp" width="398" height="530" alt="La entrada de Lilafken Apart dentro del Pichiverso" loading="lazy" decoding="async"><b>Lilafken Apart</b><span>Se reserva en línea</span></a><a class="local par" href="https://pichilemuonline.cl" target="_blank" rel="noopener"><span class="dos-fotos"><img src="/sitio/v/inf-real.webp" width="599" height="398" alt="El barrio Infiernillo visto por el dron y en el juego" loading="lazy" decoding="async"><img src="/sitio/v/inf-juego.webp" width="598" height="398" alt="" loading="lazy" decoding="async"></span><b>Lugares reales</b><span>Desde mi dron</span></a></div></div></section>
+<div class="capa dentro" data-capa="dentro"><h2>Mis sistemas, por dentro</h2>
+<section class="sistema s-lemu" data-capa="lemu"><div class="txt"><p class="nombre">LEMU</p><h3>El sistema de reservas</h3><p>Lo uso todos los días en Lilafken, un alojamiento de 13 departamentos. Una reserva entra por la web y LEMU cierra esas fechas en Booking y Airbnb.</p><a class="enlace" href="https://lilafken.com">Elige fechas en lilafken.com y míralo funcionar</a><p class="pie-foto">Pantalla de ejemplo, sin datos de clientes.</p></div><div class="ui lemu-ui" aria-hidden="true"><div class="ui-cab"><b>LEMU</b><span>Alojamiento de ejemplo</span><i>Sincronizado</i></div>
+<div class="cal"><div class="dias"><span></span><span>Lu<b>4</b></span><span>Ma<b>5</b></span><span>Mi<b>6</b></span><span>Ju<b>7</b></span><span>Vi<b>8</b></span><span>Sá<b>9</b></span><span>Do<b>10</b></span><span>Lu<b>11</b></span><span>Ma<b>12</b></span><span>Mi<b>13</b></span><span>Ju<b>14</b></span><span>Vi<b>15</b></span></div><div class="fila" style="--f:1"><span>Depto 1</span></div><div class="fila" style="--f:2"><span>Depto 2</span></div><div class="fila" style="--f:3"><span>Depto 3</span></div><div class="fila" style="--f:4"><span>Depto 4</span></div><div class="fila" style="--f:5"><span>Depto 5</span></div><div class="fila" style="--f:6"><span>Depto 6</span></div><div class="barras"><i class="k1" style="grid-row:1;grid-column:1/span 3">Ana</i><i class="k2" style="grid-row:2;grid-column:3/span 2">Tomás</i><i class="k0" style="grid-row:3;grid-column:1/span 4">Familia Rojas</i><i class="k2" style="grid-row:5;grid-column:2/span 3">Inés y Leo</i><i class="k1" style="grid-row:6;grid-column:4/span 3">Paula</i><i class="k0" style="grid-row:1;grid-column:6/span 3">Diego</i><i class="k1" style="grid-row:3;grid-column:8/span 4">Marta</i><i class="k2" style="grid-row:2;grid-column:7/span 5">Grupo de surf</i><i class="k0" style="grid-row:5;grid-column:9/span 3">Javier</i><i class="k0 nueva" style="grid-row:4;grid-column:5/span 3">Web</i></div></div>
+<div class="canales"><span class="k0">Web</span><span class="k1">Booking</span><span class="k2">Airbnb</span></div>
+<div class="toast"><b>Reserva nueva por la web</b><span>Depto 4, tres noches</span></div><div class="oks"><span>Booking, fechas cerradas</span><span>Airbnb, fechas cerradas</span></div></div></section>
+<section class="sistema s-lila" data-capa="lila"><div class="txt"><p class="nombre">LILA</p><h3>La asistente que responde</h3><p>La construí para contestar por WhatsApp a quienes buscan alojamiento, con las fechas y precios de LEMU. Si no sabe algo, no inventa: avisa a una persona. Hoy trabaja en un número propio y la sigo mejorando.</p><p class="pie-foto">Pantalla de ejemplo, sin datos de clientes.</p></div><div class="ui tel-ui"><div class="tel-cab"><b>L</b><div>LILA<span>asistente del alojamiento</span></div></div><div class="chat"><p class="e">Hola, ¿tienen algo para este fin de semana?</p><p class="s">¡Hola! Sí. ¿Cuántas personas son y qué noches necesitan?</p><p class="e">Dos, viernes y sábado.</p><p class="s">Reviso el calendario. El Depto 4 está libre esas dos noches y tiene terraza.</p><p class="e">¿Puedo llevar a mi perro?</p><p class="s">Eso prefiero confirmarlo. Ya le avisé a una persona del equipo y te responde por aquí.</p></div></div></section>
+<section class="sistema s-plani" data-capa="plani"><div class="txt"><p class="nombre">PLANI</p><h3>El calendario de publicaciones</h3><p>Prepara, ordena y programa lo que publican mis marcas. Nada sale sin que una persona lo apruebe.</p><p class="pie-foto">Pantalla de ejemplo, sin datos de clientes.</p></div><div class="ui plani-ui" aria-hidden="true"><div class="ui-cab"><b>PLANI</b><span>Este mes</span><em>Aprobar</em></div><div class="mes"><span class="d">Lu</span><span class="d">Ma</span><span class="d">Mi</span><span class="d">Ju</span><span class="d">Vi</span><span class="d">Sá</span><span class="d">Do</span><div><small>1</small></div><div><small>2</small><i class="t1">Reel</i></div><div><small>3</small></div><div><small>4</small><i class="t0">Foto</i></div><div><small>5</small><i class="t3">Texto</i></div><div><small>6</small></div><div><small>7</small><i class="t1">Reel</i></div><div><small>8</small></div><div><small>9</small><i class="t2">Video</i></div><div><small>10</small><i class="t0">Foto</i></div><div><small>11</small></div><div><small>12</small><i class="t1">Reel</i></div><div><small>13</small></div><div><small>14</small><i class="t3">Texto</i></div><div><small>15</small></div><div><small>16</small><i class="t0">Foto</i></div><div><small>17</small><i class="t1">Reel</i></div><div><small>18</small></div><div><small>19</small><i class="t2">Video</i></div><div><small>20</small></div><div><small>21</small><i class="t3">Texto</i></div><div><small>22</small></div><div><small>23</small><i class="t1">Reel</i></div><div><small>24</small><i class="t0">Foto</i></div><div><small>25</small></div><div><small>26</small><i class="t1">Reel</i></div><div><small>27</small></div><div><small>28</small><i class="t3">Texto</i></div></div><div class="estados"><span class="e0">En revisión</span><span class="e1">Aprobado</span><span class="e2">Programado</span></div></div></section>
+</div>
+<nav class="hud" aria-hidden="true"><b><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M4 5h12M24 5h12M10 5v6M30 5v6M10 11l7 3M30 11l-7 3M15 12h10l2 5-3 3h-8l-3-3z" fill="none" stroke="#ffc247" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></b><a href="#inicio" tabindex="-1">La playa</a><a href="#ruta" tabindex="-1">La ruta</a><a href="#pichilemu" tabindex="-1">Pichilemu</a><a href="#pichiverso" tabindex="-1">Pichiverso</a><a href="#proyectos" tabindex="-1">LEMU</a><a href="#bots" tabindex="-1">LILA</a><a href="#plani" tabindex="-1">PLANI</a></nav>
+<button type="button" class="modo sin" data-modo="no" hidden>Leer sin vuelo</button>
+<div class="piloto" id="piloto" role="status" hidden>Vuelo automático. Toca la pantalla para tomar el control.</div>
+</div>
+</div>
 
-<section class="ruta" id="ruta" aria-labelledby="ruta-t">
-  <div class="wrap head">
-    <span class="cap mono">Capítulo 1 · La ruta</span>
-    <h2 class="surf rv" id="ruta-t" style="font-size:clamp(2.1rem,6vw,4rem);margin-top:.8rem;max-width:18ch">Trece años con la <em style="font-style:normal;color:var(--gold)">mochila</em> puesta.</h2>
-    <p class="intro rv" style="max-width:60ch;color:rgba(243,233,214,.82);margin-top:1rem">Por tierra, en auto y en tren. Cada viaje dejó algo que hoy uso en un proyecto. Sigue bajando: el tren avanza contigo.</p>
-  </div>
-  <div class="pin">
-    <div class="track" id="track">
-      <article class="post" style="--r:-1.2deg">
-        <div class="media fotos" data-parada="01" role="group" aria-label="Fotos del viaje por Sudamérica">
-          <figure class="f on" style="--o:50% 30%"><img src="media/historia/ruta/sudamerica-01-rapel-banos.webp" loading="lazy" width="864" height="540" alt="Matías bajando en rapel por una cascada en Baños, Ecuador" decoding="async"><figcaption class="stamp">Baños, Ecuador · 2014</figcaption></figure>
-          <figure class="f" style="--o:60% 40%"><img data-src="media/historia/ruta/sudamerica-02-machu-picchu.webp" width="960" height="600" alt="Machu Picchu con el Huayna Picchu al fondo" decoding="async"><figcaption class="stamp">Machu Picchu, Perú</figcaption></figure>
-          <figure class="f" style="--o:40% 50%"><img data-src="media/historia/ruta/sudamerica-04-suesca.webp" width="973" height="608" alt="Matías sobre las rocas de Suesca, con el valle de fondo" decoding="async"><figcaption class="stamp">Suesca, Colombia · 2013</figcaption></figure>
-          <figure class="f" style="--o:50% 60%"><img data-src="media/historia/ruta/sudamerica-06-villa-de-leyva.webp" width="1050" height="656" alt="Plaza de Villa de Leyva, Colombia, con el cerro de fondo" decoding="async"><figcaption class="stamp">Villa de Leyva, Colombia · 2013</figcaption></figure>
-          <figure class="f" style="--o:40% 40%"><img data-src="media/historia/ruta/sudamerica-03-cascada.webp" width="1120" height="700" alt="Matías con casco junto a una cascada en Ecuador" decoding="async"><figcaption class="stamp">Ecuador · 2014</figcaption></figure>
-          <figure class="f" style="--o:65% 50%"><img data-src="media/historia/ruta/sudamerica-07-caribe.webp" width="1075" height="672" alt="Playa con palmeras en el Caribe colombiano" decoding="async"><figcaption class="stamp">Caribe colombiano · 2013</figcaption></figure>
-          <figure class="f" style="--o:50% 45%"><img data-src="media/historia/ruta/sudamerica-05-nubes.webp" width="1120" height="700" alt="Matías en un cerro entre nubes, en Ecuador" decoding="async"><figcaption class="stamp">Ecuador · 2014</figcaption></figure>
-          <figure class="f" style="--o:35% 55%"><img data-src="media/historia/ruta/sudamerica-08-costa-ecuador.webp" width="1120" height="700" alt="Playa y bosque en la costa de Ecuador" decoding="async"><figcaption class="stamp">Costa de Ecuador · 2014</figcaption></figure>
-        </div><!-- /fotos 01 -->
-        <div class="body"><span class="mono n">Parada 01 · Sudamérica</span><h3>Mochila al hombro</h3><p>Recorrí Sudamérica por tierra hasta Colombia. Ahí aprendí a moverme con poco y a preguntar todo.</p></div>
-      </article>
-      <article class="post" style="--r:1deg">
-        <div class="media fotos" data-parada="02" role="group" aria-label="Fotos de los viajes a Canadá y Estados Unidos">
-          <figure class="f on" style="--o:45% 40%"><img src="media/historia/ruta/norteamerica-01-bodega-matias.webp" loading="lazy" width="1120" height="700" alt="Matías revisando ropa americana en la bodega de un proveedor en Toronto" decoding="async"><figcaption class="stamp">Toronto · 2015</figcaption></figure>
-          <figure class="f" data-d="9"><video data-vsrc="media/historia/ruta/norteamerica-00-bodega.mp4" data-poster="media/historia/ruta/norteamerica-00-bodega.jpg" muted loop playsinline preload="none" aria-label="Bodega del proveedor en Toronto: muros de fardos de ropa americana"></video><figcaption class="stamp">Bodega del proveedor · 2015</figcaption></figure>
-          <figure class="f" style="--o:50% 35%"><img data-src="media/historia/ruta/norteamerica-02-nueva-york.webp" width="1120" height="700" alt="Times Square de noche, Nueva York" decoding="async"><figcaption class="stamp">Times Square · 2015</figcaption></figure>
-          <figure class="f" style="--o:50% 40%"><img data-src="media/historia/ruta/norteamerica-05-chaqueta.webp" width="1120" height="700" alt="Matías mostrando una chaqueta en la bodega del proveedor" decoding="async"><figcaption class="stamp">Bodega · Toronto 2015</figcaption></figure>
-          <figure class="f" style="--o:60% 50%"><img data-src="media/historia/ruta/norteamerica-03-niagara.webp" width="1120" height="700" alt="Cataratas del Niágara" decoding="async"><figcaption class="stamp">Cataratas del Niágara · 2015</figcaption></figure>
-          <figure class="f" style="--o:55% 35%"><img data-src="media/historia/ruta/norteamerica-09-mama-fardos.webp" width="1120" height="700" alt="La mamá de Matías entre muros de fardos de ropa en la bodega del proveedor en Toronto" decoding="async"><figcaption class="stamp">Con mi mamá · Toronto 2015</figcaption></figure>
-          <figure class="f" style="--o:50% 50%"><img data-src="media/historia/ruta/norteamerica-06-patines.webp" width="1120" height="700" alt="Caja con patines usados en la bodega del proveedor" decoding="async"><figcaption class="stamp">Toronto · 2015</figcaption></figure>
-          <figure class="f" style="--o:50% 30%"><img data-src="media/historia/ruta/norteamerica-10-mama-eligiendo.webp" width="1120" height="700" alt="La mamá de Matías eligiendo ropa en la bodega del proveedor en Toronto" decoding="async"><figcaption class="stamp">Mi mamá eligiendo ropa · 2015</figcaption></figure>
-          <figure class="f" style="--o:50% 30%"><img data-src="media/historia/ruta/norteamerica-04-toronto.webp" width="1120" height="700" alt="La torre CN de Toronto entre edificios" decoding="async"><figcaption class="stamp">Toronto · 2015</figcaption></figure>
-          <figure class="f" style="--o:30% 60%"><img data-src="media/historia/ruta/norteamerica-11-mama-oficina.webp" width="1120" height="700" alt="La mamá de Matías junto al logo del proveedor en su oficina de Toronto" decoding="async"><figcaption class="stamp">Oficina del proveedor · 2015</figcaption></figure>
-          <figure class="f" style="--o:40% 50%"><img data-src="media/historia/ruta/norteamerica-08-poleras.webp" width="1120" height="700" alt="Poleras americanas elegidas para la importadora" decoding="async"><figcaption class="stamp">Ropa americana · 2015</figcaption></figure>
-        </div><!-- /fotos 02 -->
-        <div class="body"><span class="mono n">Parada 02 · Canadá y EE. UU.</span><h3>En auto, buscando ropa</h3><p>Arrendaba auto para encontrar proveedores de ropa americana. De esos viajes salió un proyecto entero.</p></div>
-      </article>
-      <article class="post" style="--r:-.8deg">
-        <div class="media"><video data-src="media/historia/europa-mar.mp4" poster="media/historia/europa-mar.jpg" muted loop playsinline preload="none" aria-label="Mar Báltico al atardecer, grabado con dron"></video><span class="stamp">Con mi dron</span></div>
-        <div class="body"><span class="mono n">Parada 03 · Europa en tren</span><h3>Tres meses de rieles</h3><p>Viajé en tren por Europa del Este y el norte, una y otra vez. Ventana, cuaderno y muchas ideas.</p></div>
-      </article>
-      <article class="post" style="--r:1.4deg">
-        <div class="media"><video data-src="media/historia/brasil.mp4" poster="media/historia/brasil.jpg" muted loop playsinline preload="none" aria-label="Playa de Prainha, Brasil, desde el dron"></video><span class="stamp">Prainha · 2022</span></div>
-        <div class="body"><span class="mono n">Parada 04 · Brasil</span><h3>El dron se suma al viaje</h3><p>Empecé a grabar desde el aire. Mirar un lugar desde arriba cambia cómo lo cuentas.</p></div>
-      </article>
-      <article class="post" style="--r:-1deg">
-        <div class="media"><video data-src="media/historia/dinamarca.mp4" poster="media/historia/dinamarca.jpg" muted loop playsinline preload="none" aria-label="Campo y mar en Dinamarca, desde el dron"></video><span class="stamp">Dinamarca · 2024</span></div>
-        <div class="body"><span class="mono n">Parada 05 · Dinamarca</span><h3>Campo, mar y silencio</h3><p>Lugares chicos que funcionan bien. Ahí entendí que lo simple, bien hecho, alcanza.</p></div>
-      </article>
-      <article class="post" style="--r:.8deg">
-        <div class="media"><video data-src="media/historia/pichilemu-vuelta.mp4" poster="media/historia/pichilemu-vuelta.jpg" muted loop playsinline preload="none" aria-label="Pichilemu desde el dron"></video><span class="stamp">Pichilemu</span></div>
-        <div class="body"><span class="mono n">Parada 06 · De vuelta</span><h3>Todo vuelve a Pichilemu</h3><p>Lo que aprendí afuera lo traje aquí, para construir proyectos con lo que hay en el lugar.</p></div>
-      </article>
-    </div>
-    <div class="rail" aria-hidden="true">
-      <svg class="tren" id="tren" viewBox="0 0 64 32" fill="currentColor"><rect x="2" y="6" width="44" height="18" rx="5"/><rect x="44" y="10" width="16" height="14" rx="4"/><rect x="8" y="10" width="9" height="7" rx="2" fill="#0d161e"/><rect x="21" y="10" width="9" height="7" rx="2" fill="#0d161e"/><rect x="48" y="13" width="8" height="5" rx="1.5" fill="#0d161e"/><circle cx="12" cy="27" r="4"/><circle cx="34" cy="27" r="4"/><circle cx="53" cy="27" r="4"/></svg>
-      <span class="mono km" id="km">Parada 01 de 06</span>
-    </div>
-  </div>
+<section class="banda aporta" id="aporte">
+<h2>Lo que puedo aportar a tu equipo</h2>
+<ul class="pruebas"><li><h3>Automatizar con IA</h3><p>Asistentes que responden, avisos y tareas repetidas que dejan de hacerse a mano.</p><p class="prueba"><b>La prueba</b>LEMU, LILA y PLANI. Los construí dirigiendo a la IA, sin escribir código.</p><a class="enlace" href="#proyectos">Entrar otra vez</a></li><li><h3>Turismo y alojamiento</h3><p>Reservas, precios, huéspedes y canales de venta. Lo vivo a diario.</p><p class="prueba"><b>La prueba</b>Las reservas de lilafken.com pasan por mi sistema.</p><a class="enlace" href="https://lilafken.com">Abrir lilafken.com</a></li><li><h3>Webs y tiendas</h3><p>Del primer texto a la web en línea, con reservas, catálogo o pagos.</p><p class="prueba"><b>La prueba</b>13 casos en línea que puedes abrir ahora.</p><a class="enlace" href="https://kreathur.agency/portafolio/">Ver los 13 casos</a></li><li><h3>Mundos en videojuego</h3><p>Una ciudad, una marca o una calle de tiendas que se recorre caminando.</p><p class="prueba"><b>La prueba</b>El Pichiverso, hecho a partir de Pichilemu.</p><a class="enlace" href="#pichiverso">Verlo otra vez</a></li><li><h3>Video y dron</h3><p>Grabo, edito y publico, desde el aire y a pie.</p><p class="prueba"><b>La prueba</b>El vuelo que acabas de hacer está armado con mis propias tomas.</p><a class="enlace" href="https://www.youtube.com/@MatiWlog">Ver mi canal</a></li><li><h3>Negociar y coordinar</h3><p>Encuentro proveedores, cierro acuerdos y sigo el proceso hasta que llega.</p><p class="prueba"><b>La prueba</b>Coordiné contenedores desde Canadá hasta Chile.</p><a class="enlace" href="#ruta">Volver a la ruta</a></li></ul>
 </section>
 
-<section class="chap proy" id="proyectos">
-  <div class="wrap">
-    <span class="cap mono">Capítulo 2 · Lo que nació en el camino</span>
-    <h2 class="surf rv">Proyectos con <em>historia</em> propia.</h2>
-    <p class="intro rv">No son ideas en una pizarra. Son cosas que funcionan hoy en Pichilemu, y aquí te muestro cómo se hicieron.</p>
-    <div class="pgrid">
-      <a class="pcard rv" href="https://importadoramaully.cl/" target="_blank" rel="noopener">
-        <div class="media"><img src="media/web-maully.jpg" alt="Web de Importadora Maully con lotes de ropa americana" loading="lazy"></div>
-        <div class="body"><span class="mono" style="color:var(--sea-2)">Ropa americana</span><h3>Seleccionada a mano</h3><p>De los viajes buscando proveedores nació Importadora Maully: fardos y lotes de ropa americana, revisados prenda por prenda.</p><span class="go">importadoramaully.cl →</span></div>
-      </a>
-      <a class="pcard rv" href="https://camperizate.pichilemuonline.cl/" target="_blank" rel="noopener">
-        <div class="media"><video data-src="media/historia/tiny-puente.mp4" poster="media/historia/tiny-puente.jpg" muted loop playsinline preload="none" aria-label="La tiny home cruzando el puente camino al Pangal"></video></div>
-        <div class="body"><span class="mono" style="color:var(--sea-2)">Tiny Home y Camperízate</span><h3>Una casa sobre ruedas</h3><p>La tiny cruzando el puente camino al Pangal, en mayo de 2026. Camperízate reúne la tiny y la carpa inflable.</p><span class="go">Ver Camperízate →</span></div>
-      </a>
-      <a class="pcard rv" href="https://lilafken.com/" target="_blank" rel="noopener">
-        <div class="media"><img src="media/web-lilafken.jpg" alt="Web de Lilafken" loading="lazy"></div>
-        <div class="body"><span class="mono" style="color:var(--sea-2)">Hospedaje · Caso real</span><h3>Lilafken</h3><p>Un proyecto en el que trabajo: reservas directas en su web, bot de WhatsApp y panel para el equipo. Aquí se probó todo antes de ofrecerlo.</p><span class="go">lilafken.com →</span></div>
-      </a>
-    </div>
-  </div>
+<section class="banda cv" id="cv">
+<h2>Mi CV en una página</h2>
+<div class="hoja"><ol><li><p class="cuando">Hoy</p><div><h3>Lilafken Apart</h3><p class="rol">Fundador</p><p>13 departamentos en Pichilemu: reservas, precios, huéspedes y canales de venta, con LEMU.</p></div></li><li><p class="cuando">Hoy</p><div><h3>Pichilemu Online</h3><p class="rol">Fundador</p><p>La guía del pueblo en línea: negocios, alojamientos y qué hacer.</p></div></li><li><p class="cuando">En prueba</p><div><h3>Pichiverso</h3><p class="rol">Fundador</p><p>Pichilemu convertido en videojuego, con locales reales que venden en línea.</p></div></li><li><p class="cuando">2019 a hoy</p><div><h3>Kreathur Agency</h3><p class="rol">Webs, automatización y contenido</p><p>Webs, tiendas y asistentes con IA para clientes de Chile y Alemania.</p></div></li><li><p class="cuando">Hoy</p><div><h3>MatiWlog</h3><p class="rol">Video y contenido</p><p>Mi canal: viajes, dron y cómo construyo con IA, de la grabación a la publicación.</p></div></li><li><p class="cuando">Desde 2015</p><div><h3>Comercio internacional</h3><p class="rol">Compras y logística</p><p>Proveedores encontrados en persona en Canadá y Estados Unidos, contratos y contenedores hasta Chile.</p></div></li></ol>
+<dl><div><dt>Idiomas</dt><dd><b>Español</b> nativo</dd><dd><b>Inglés</b> C1, avanzado</dd><dd><b>Alemán</b> B2</dd></div><div><dt>Estudios</dt><dd>Negocios Internacionales, Instituto Asiático de Cultura, 2017 a 2018</dd></div><div><dt>Herramientas</dt><dd>Claude, ChatGPT, n8n, HeyGen, Higgsfield y Google Drive</dd></div><div><dt>Dónde</dt><dd>Pichilemu, Chile. En remoto.</dd></div><a class="boton" href="#contacto">Trabajemos juntos</a></dl></div>
 </section>
 
-<section class="chap hoy" id="hoy">
-  <div class="wrap g">
-    <div>
-      <figure class="foto rv"><img src="media/historia/mati-ia-micro-2.webp" alt="Mati frente al micrófono" loading="lazy"></figure>
-      <div class="tira rv"><img src="media/historia/mati-ia-oliva.webp" alt="Mati con camisa verde" loading="lazy"><img src="media/historia/mati-ia-podcast.webp" alt="Mati grabando un podcast" loading="lazy"><img src="media/historia/mati-ia-hoodie-azul.webp" alt="Mati con polerón azul" loading="lazy"></div>
-    </div>
-    <div>
-      <span class="cap mono">Capítulo 3 · Hoy</span>
-      <h2 class="surf rv">Ahora cuento el <em>cómo</em>.</h2>
-      <p class="intro rv">Grabo lo que aprendo: dron, IA y cómo armar proyectos que te quitan trabajo repetido. En Kreathur hacemos el resultado; aquí te muestro el camino.</p>
-      <div class="tres rv">
-        <a href="#portafolio"><span class="ic" aria-hidden="true">✦</span><span><b>Portafolio flotante</b><span>9 casos reales y 31 demos en una nube 3D. Tócala y gira.</span></span></a>
-        <a href="https://kreathur.agency/portafolio/oficina/" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">▦</span><span><b>Oficina Virtual</b><span>Un proyecto ordenado como una oficina que se recorre jugando.</span></span></a>
-        <a href="https://kreathur.agency" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">K</span><span><b>Kreathur Agency</b><span>Webs, reservas, bots y apps por suscripción.</span></span></a>
-      </div>
-    </div>
-  </div>
-  <div class="wrap" style="margin-top:clamp(3rem,7vw,5rem)">
-    <div style="display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:1rem">
-      <div><span class="cap mono">En YouTube</span><h3 class="surf" style="font-size:clamp(1.6rem,4vw,2.4rem);margin-top:.6rem">Mira cómo se hace</h3></div>
-      <a class="btn btn-line" href="https://www.youtube.com/@MatiWlog?sub_confirmation=1" target="_blank" rel="noopener">Suscríbete al canal</a>
-    </div>
-    <div class="yt" id="yt">
-      <button type="button" data-id="8qo7YqZRJt4" aria-label="Reproducir video de YouTube"><img src="https://i.ytimg.com/vi/8qo7YqZRJt4/hqdefault.jpg" alt="" loading="lazy"></button>
-      <button type="button" data-id="484seZN8MyI" aria-label="Reproducir video de YouTube"><img src="https://i.ytimg.com/vi/484seZN8MyI/hqdefault.jpg" alt="" loading="lazy"></button>
-      <button type="button" data-id="K7qddivaR2U" aria-label="Reproducir video de YouTube"><img src="https://i.ytimg.com/vi/K7qddivaR2U/hqdefault.jpg" alt="" loading="lazy"></button>
-    </div>
-  </div>
+<section class="banda hoy" id="hoy">
+<h2>Cómo construyo sin escribir código</h2>
+<ol class="pasos"><li><h3>Explico el problema</h3><p>Escribo en palabras simples qué tiene que pasar, para quién y qué no puede fallar.</p></li><li><h3>Dirijo a la IA</h3><p>Claude escribe el código. Yo pregunto, comparo opciones y decido.</p></li><li><h3>Pruebo antes de instalar</h3><p>Todo parte en una copia. Después lo uso en mis propios proyectos.</p></li><li><h3>Corrijo y vigilo</h3><p>Las cosas fallan. Busco la causa, la arreglo y dejo un aviso para que no se repita.</p></li></ol>
 </section>
 
-<section class="chap free" id="gratis">
-  <div class="wrap">
-    <span class="cap mono">Gratis</span>
-    <h2 class="surf rv">Lo que me preguntan, escrito <em>una vez</em>.</h2>
-    <div class="fgrid">
-      <a class="rv" href="media/guia-ia-practica.pdf" target="_blank" rel="noopener"><b>IA práctica para tu proyecto</b><span>Qué usar, qué no y cómo empezar hoy sin pagar de más.</span><em>Descargar PDF →</em></a>
-      <a class="rv" href="media/checklist-viaje.pdf" target="_blank" rel="noopener"><b>Checklist de viaje</b><span>Lo que reviso antes de salir a grabar, con dron o sin él.</span><em>Descargar PDF →</em></a>
-      <a class="rv" href="media/guia-no-te-estafen.pdf" target="_blank" rel="noopener"><b>Que no te estafen con tu web</b><span>Preguntas que debes hacer antes de pagarle a cualquiera. Incluso a mí.</span><em>Descargar PDF →</em></a>
-    </div>
-  </div>
+<section class="banda videos" id="videos">
+<div class="cab"><div><h2>Lo cuento mientras lo hago</h2><p class="intro">En YouTube muestro cómo construyo, cómo viajo y qué me sale mal.</p></div><a class="boton" href="https://www.youtube.com/@MatiWlog?sub_confirmation=1">Suscríbete al canal</a></div>
+<div class="tres"><a href="https://www.youtube.com/watch?v=8qo7YqZRJt4"><div class="mini"><img src="/sitio/video-claude.webp" width="760" height="427" loading="lazy" alt=""></div><span>No sé programar y tengo 7 proyectos funcionando solos</span></a><a href="https://www.youtube.com/watch?v=oljc4ecUrrw"><div class="mini"><img src="/sitio/video-auto.webp" width="760" height="427" loading="lazy" alt=""></div><span>Compré un auto podrido en Alemania para volverlo casa rodante</span></a><a href="https://www.youtube.com/watch?v=nXMH5ggLOQ0"><div class="mini"><img src="/sitio/video-burweg.webp" width="760" height="427" loading="lazy" alt=""><time datetime="PT11M12S">11:12</time></div><span>Me perdí en bici en Alemania y volví 5 años después</span></a></div>
 </section>
 
-<section class="chap contact" id="contacto">
-  <div class="wrap">
-    <div class="g">
-      <div>
-        <span class="cap mono">Fin del capítulo · Tu turno</span>
-        <h2 class="surf rv">¿Qué proyecto quieres <em>echar a andar</em>?</h2>
-        <p class="intro rv">Te respondo yo, por WhatsApp. Escribe abajo y se abre el mensaje listo para enviar.</p>
-        <div class="rv" style="display:flex;align-items:center;gap:.9rem;margin-top:1.4rem"><img src="media/historia/mati-ia-micro-2.webp" alt="Mati" loading="lazy" style="width:64px;height:64px;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid var(--foam)"><span style="font-size:.92rem;color:rgba(243,233,214,.8)"><b style="color:var(--sand)">Mati Aguilera</b><br>Pichilemu, Chile<br><a href="https://www.instagram.com/matiwlog" target="_blank" rel="noopener" style="color:var(--foam)">Instagram @matiwlog</a></span></div>
-      </div>
-      <form id="fwa" class="rv">
-        <label>Tu nombre<input name="n" autocomplete="name" required></label>
-        <label>Tu proyecto<input name="p" placeholder="Ej.: cabañas en Cáhuil, tienda de ropa…"></label>
-        <label>¿Qué necesitas?<textarea name="q" required></textarea></label>
-        <button class="btn btn-sun" type="submit">Enviar por WhatsApp</button>
-        <p class="nota">No guardamos lo que escribes: el texto va directo a WhatsApp.</p>
-      </form>
-    </div>
-    <footer>
-      <span>© MatiWlog · Pichilemu · <a href="recursos.html">Recursos</a> · <a href="biblioteca.html">Biblioteca</a> · <a href="privacidad.html">Privacidad</a></span>
-      <span class="eco"><a href="https://www.youtube.com/@MatiWlog" target="_blank" rel="noopener">YouTube</a><a href="https://www.instagram.com/matiwlog" target="_blank" rel="noopener">Instagram</a><a href="https://tiktok.com/@matiwlog" target="_blank" rel="noopener">TikTok</a><a href="https://kreathur.agency" target="_blank" rel="noopener">Kreathur</a><a href="https://www.instagram.com/soy.lenia/" target="_blank" rel="noopener">LenIA</a><a href="https://pichilemuonline.cl" target="_blank" rel="noopener">Pichilemu Online</a></span>
-    </footer>
-  </div>
+<section class="banda guias" id="gratis">
+<div><h2>Guías gratis</h2><p class="intro">Lo que más me preguntan, escrito una vez. Sin registro.</p><a class="enlace" href="/biblioteca.html">Ver toda la biblioteca</a></div>
+<ul class="lista"><li><a href="/media/guia-ia-practica.pdf" hreflang="es"><b>IA práctica</b><span>Por dónde empezar, sin saber programar.</span><i>PDF</i></a></li><li><a href="/media/guia-no-te-estafen.pdf" hreflang="es"><b>Que no te estafen con tu web</b><span>Qué preguntar antes de pagarle a cualquiera.</span><i>PDF</i></a></li><li><a href="/media/checklist-viaje.pdf" hreflang="es"><b>Checklist de viaje</b><span>Lo que reviso antes de salir a grabar.</span><i>PDF</i></a></li></ul>
 </section>
 
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-<script>
-(function(){
-  var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  /* nav sólida al bajar */
-  var nav=document.getElementById('nav');
-  addEventListener('scroll',function(){nav.classList.toggle('solid',scrollY>40)},{passive:true});
-
-  var mb=document.querySelector('.menu'),mu=document.getElementById('menu');mb.addEventListener('click',function(){var on=mu.classList.toggle('on');mb.setAttribute('aria-expanded',on);mb.textContent=on?'✕':'☰'});mu.addEventListener('click',function(e){if(e.target.closest('a')){mu.classList.remove('on');mb.setAttribute('aria-expanded',false);mb.textContent='☰'}});
-  /* aparición suave */
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
-  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-
-  /* videos: cargan y se reproducen solo cuando se ven */
-  var vo=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(v.dataset.src&&!v.src){v.src=v.dataset.src}v.play().catch(function(){})}else{v.pause()}})},{threshold:.25});
-  document.querySelectorAll('video[data-src]').forEach(function(v){vo.observe(v)});
-  var hv=document.querySelector('.hero video');if(quieto&&hv){hv.removeAttribute('autoplay');hv.pause()}
-
-  /* la ruta: el scroll vertical mueve las postales y el tren */
-  var ruta=document.getElementById('ruta'),track=document.getElementById('track'),tren=document.getElementById('tren'),km=document.getElementById('km'),posts=track.querySelectorAll('.post');
-  if(quieto||!window.gsap||!window.ScrollTrigger){ruta.classList.add('sinpin');return}
-  gsap.registerPlugin(ScrollTrigger);
-  function largo(){return Math.max(0,track.scrollWidth-innerWidth)}
-  var anim=gsap.to(track,{x:function(){return -largo()},ease:'none',scrollTrigger:{trigger:ruta.querySelector('.pin'),start:'top top',end:function(){return '+='+largo()},pin:true,scrub:.6,invalidateOnRefresh:true,anticipatePin:1,snap:{snapTo:1/(posts.length-1),duration:{min:.2,max:.6},delay:.08,ease:'power1.inOut'},
-    onUpdate:function(s){var p=s.progress,w=ruta.querySelector('.rail').clientWidth-96;tren.style.transform='translateX('+(p*w).toFixed(1)+'px)';var n=Math.round(p*(posts.length-1))+1;km.textContent='Parada '+String(n).padStart(2,'0')+' de '+String(posts.length).padStart(2,'0')}}});
-  /* cada postal se endereza y respira al pasar por el centro */
-  posts.forEach(function(p){gsap.fromTo(p,{scale:.92},{scale:1,ease:'none',scrollTrigger:{trigger:p,containerAnimation:anim,start:'left 90%',end:'center center',scrub:true}})});
-  addEventListener('load',function(){ScrollTrigger.refresh()});
-  /* con teclado: al llegar a un botón de una postal, la ruta avanza hasta esa postal */
-  track.addEventListener('focusin',function(e){var p=e.target.closest('.post'),st=anim.scrollTrigger,kb=false;try{kb=e.target.matches(':focus-visible')}catch(x){}if(!p||!st||!kb)return;scrollTo(0,st.start+(st.end-st.start)*[].indexOf.call(posts,p)/(posts.length-1))});
-})();
-
-/* La ruta, paradas 01 y 02: varias fotos que pasan solas mientras se ven. Se pausan con el botón y se avanza tocando la foto. */
-(function(){
-  var quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  [].forEach.call(document.querySelectorAll('.fotos'),function(c){
-    var figs=[].slice.call(c.querySelectorAll('.f')),n=figs.length,act=0,ped=0,visto=false,usuario=quieto;
-    if(n<2)return;
-    c.classList.add('quieta');
-    var sig=document.createElement('button');sig.type='button';sig.className='sig';sig.setAttribute('aria-label','Foto siguiente');
-    var ctl=document.createElement('div');ctl.className='ctl';
-    ctl.innerHTML='<button type="button" class="pp" aria-label="Pausar fotos" aria-pressed="false"><svg class="pausa" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="1.5" width="3" height="9" rx="1"/><rect x="7" y="1.5" width="3" height="9" rx="1"/></svg><svg class="play" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 1.8v8.4L10.4 6z"/></svg></button><span class="segs" aria-hidden="true"></span>';
-    var pp=ctl.querySelector('.pp'),barra=ctl.querySelector('.segs');
-    var segs=figs.map(function(f,i){var s=document.createElement('span');s.className='seg'+(i?'':' on');if(f.dataset.d)s.style.setProperty('--d',f.dataset.d+'s');s.appendChild(document.createElement('i'));barra.appendChild(s);return s});
-    c.appendChild(sig);c.appendChild(ctl);
-    function corre(){return visto&&!usuario&&!document.hidden}
-    /* las fotos se piden de a una: la que se muestra y la que viene */
-    function carga(i){var f=figs[(i+n)%n],m=f.querySelector('img'),v=f.querySelector('video');if(m&&!m.getAttribute('src'))m.src=m.dataset.src;if(v&&!v.getAttribute('poster'))v.poster=v.dataset.poster;return f}
-    function video(i,on){var v=figs[i].querySelector('video');if(!v)return;if(on&&corre()){if(!v.getAttribute('src'))v.src=v.dataset.vsrc;v.play().catch(function(){})}else v.pause()}
-    function mostrar(k){if(k===act)return;var prev=act,v=figs[k].querySelector('video');act=k;
-      figs.forEach(function(f,i){f.classList.toggle('on',i===k);f.classList.toggle('sale',i===prev)});
-      segs.forEach(function(s,i){s.classList.toggle('hecho',i<k);s.classList.toggle('on',i===k)});
-      video(prev,false);if(v){try{v.currentTime=0}catch(x){}}video(k,true)}
-    function ir(k){k=(k+n)%n;ped=k;var m=carga(k).querySelector('img');carga(k+1);
-      (m&&m.decode?m.decode().catch(function(){}):Promise.resolve()).then(function(){if(ped===k)mostrar(k)})}
-    function estado(){var on=corre();c.classList.toggle('quieta',!on);pp.setAttribute('aria-pressed',String(usuario));video(act,on);if(on)carga(act+1)}
-    segs.forEach(function(s,i){s.firstChild.addEventListener('animationend',function(){if(i===act&&corre())ir(act+1)})});
-    sig.addEventListener('click',function(){ir(act+1)});
-    barra.addEventListener('click',function(e){var s=e.target.closest('.seg');if(s)ir(segs.indexOf(s))});
-    pp.addEventListener('click',function(){usuario=!usuario;estado()});
-    document.addEventListener('visibilitychange',estado);
-    /* corren solo con al menos un tercio de la postal a la vista */
-    if('IntersectionObserver' in window)new IntersectionObserver(function(es){visto=es[es.length-1].intersectionRatio>=.34;estado()},{threshold:.35}).observe(c);
-    else{visto=true;estado()}
-  });
-})();
-
-/* YouTube: se carga solo al tocar */
-document.querySelectorAll('#yt button').forEach(function(b){b.addEventListener('click',function(){if(b.querySelector('iframe'))return;var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title='Video de MatiWlog en YouTube';b.appendChild(f)})});
-
-/* Contacto: arma el mensaje y abre WhatsApp */
-document.getElementById('fwa').addEventListener('submit',function(e){e.preventDefault();var f=e.target,t='Hola Mati, soy '+f.n.value.trim()+'.'+(f.p.value.trim()?' Mi proyecto: '+f.p.value.trim()+'.':'')+' Necesito: '+f.q.value.trim();if(window.umami)window.umami.track('formulario-whatsapp');window.open('https://wa.me/56968442594?text='+encodeURIComponent(t),'_blank','noopener')});
-</script>
-<script src="js/portafolio-flotante.js?v=20261117" defer></script>
+<section class="contacto mar" id="contacto">
+<div class="marco-video" aria-hidden="true"><video class="fondo f-lobos" muted loop playsinline preload=none aria-hidden="true" tabindex="-1"><source src="/sitio/v/lobos-d.mp4" type="video/mp4" media="(min-aspect-ratio:85/100)"><source src="/sitio/v/lobos-m.mp4" type="video/mp4"></video></div>
+<div class="rejilla">
+<div class="invita"><h2>Cuéntame qué necesita tu equipo</h2><p>Respondo yo. Escribe abajo y se abre WhatsApp con el mensaje listo. Tú lo envías.</p><p><a class="correo" href="https://wa.me/56968442594" target="_blank" rel="noopener">WhatsApp +56 9 6844 2594</a></p><p>¿Buscas una web o un asistente para tu negocio? Eso lo hago con <a href="https://kreathur.agency">Kreathur</a>. Si estás en Pichilemu, con <a href="https://pichilemuonline.cl">Pichilemu Online</a>.</p></div>
+<form id="contacto-form" novalidate data-wa="56968442594" data-correo="+56 9 6844 2594" data-asunto="Escribo desde matiwlog.com" data-hola="Hola Matías, soy {n}." data-emp="Empresa o proyecto: {e}." data-falta="Escribe tu nombre y qué necesitas." data-listo="Si no se abrió nada, escríbeme por WhatsApp al">
+<label for="f-nombre">Tu nombre<input id="f-nombre" name="nombre" autocomplete="name" required></label>
+<label for="f-empresa">Tu empresa o proyecto<input id="f-empresa" name="empresa" autocomplete="organization"></label>
+<label for="f-mensaje">¿Qué necesitas?<textarea id="f-mensaje" name="mensaje" required></textarea></label>
+<div class="botones"><button class="boton" name="via" value="wa">Enviar por WhatsApp</button></div>
+<p class="nota">Esta página no guarda lo que escribes.</p><p class="nota" id="f-estado" role="status"></p>
+</form>
+</div>
+</section>
+</main>
+<footer><p>© 2026 Matías Aguilera, Pichilemu, Chile</p><ul><li><a href="https://www.youtube.com/@MatiWlog">YouTube</a></li><li><a href="https://www.instagram.com/matiwlog">Instagram</a></li><li><a href="https://www.tiktok.com/@matiwlog">TikTok</a></li><li><a href="https://kreathur.agency">Kreathur</a></li><li><a href="https://pichilemuonline.cl">Pichilemu Online</a></li><li><a href="/biblioteca.html">Biblioteca</a></li><li><a href="/recursos.html">Recursos</a></li><li><a href="/herramientas.html">Herramientas</a></li><li><a href="/privacidad.html">Privacidad</a></li></ul></footer>
+<script src="/sitio/vuelo.js" defer onerror="document.documentElement.classList.remove('vuelo')"></script>
+<script src="/sitio/sitio.js" defer></script>
 </body>
 </html>
