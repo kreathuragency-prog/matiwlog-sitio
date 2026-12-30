@@ -27,7 +27,7 @@
 
   // El mar del contacto se mueve solo cuando se ve
   var lobos=d.querySelector('.f-lobos'),vis=[lobos];
-  if(!volando)vis=vis.concat([$('.f-pichi'),$('.f-verso')],$$('.foto video'));
+  if(!volando)vis=vis.concat([$('.f-pichi')],$$('.foto video'));
   if('IntersectionObserver' in window&&!quieto){
     var io=new IntersectionObserver(function(l){l.forEach(function(x){toca(x.target,x.isIntersecting);});},{rootMargin:'120px'});
     vis.forEach(function(v){if(v)io.observe(v);});
@@ -46,12 +46,11 @@
     return {el:p,txt:$('.txt',p),fotos:$$('.foto',p).map(function(f){return {el:f,k:f.className.split(' ')[1],v:$('video',f)};})};
   });
   var pichi=$('.capa.pichi'),marcoP=$('.pichi .marco-video'),sombraP=$('.pichi .sombra'),txtP=$('.pichi .txt'),vP=$('.f-pichi');
-  var verso=$('.verso'),marcoV=$('.verso .marco-video'),ventana=$('.ventana'),sombraV=$('.verso .sombra'),vV=$('.f-verso'),corte=$('.corte'),uno=$('.verso .paso1'),dos=$('.verso .paso2'),locales=$$('.local'),juego=$('.dos-fotos img:last-child'),entro=false;
   var dentro=$('.dentro'),S={};
   ['lemu','lila','plani'].forEach(function(n){var s=$('.s-'+n);S[n]={el:s,txt:$('.txt',s),ui:$('.ui',s)};});
   var barras=$$('.barras i'),nueva=$('.barras .nueva'),toast=$('.toast'),oks=$$('.oks span'),msj=$$('.chat p'),piezas=$$('.mes i'),aprobar=$('.plani-ui em');
   var estados=$$('.estados span').map(function(x){return x.textContent;}),hud=$('.hud'),marca=$('.hud b'),hl=$$('.hud a');
-  var HP=[0,7.1,18.1,20.9,25.95,29.15,32.55],FIN=34.75;
+  var HP=[0,7.1,18.1,20.6,23.8,27.2],FIN=29.4;
   hl.forEach(function(a,i){a.style.top=(HP[i]/FIN*100).toFixed(1)+'%';});
 
   // Lugar de cada foto dentro del túnel: corrimiento horizontal, vertical y profundidad
@@ -180,31 +179,8 @@
       pone(txtP,Math.min(suave(tramo(y,17.9,18.2)),1-suave(tramo(y,19.05,19.35))));
     }
 
-    // 3b. Pichiverso: una línea barre el pueblo real y lo deja convertido en videojuego
-    var enV=y>19.4&&y<25.95;
-    verso.style.visibility=enV?'visible':'hidden';
-    if(enV&&!entro)try{vV.currentTime=0;}catch(x){}
-    entro=enV;toca(vV,enV);
-    if(enV){
-      var ba=suave(tramo(y,19.55,20.85)),hu=suave(tramo(y,24.9,25.9)),be=suave(tramo(y,22.4,22.9));
-      marcoV.style.clipPath=ba>=1?'none':'inset(0 0 0 '+((1-ba)*100).toFixed(2)+'%)';
-      marcoV.style.transform='scale('+(1+be*.06+hu*.8).toFixed(4)+')';
-      verso.style.opacity=(1-hu).toFixed(3);
-      ventana.style.pointerEvents=ba>.98&&hu<.3?'auto':'none';
-      corte.style.visibility=ba>0&&ba<1?'inherit':'hidden';
-      corte.style.transform='translate3d('+((1-ba)*W).toFixed(1)+'px,0,0)';
-      sombraV.style.opacity=(suave(tramo(y,20.7,21))*(1+be)*.5).toFixed(3);
-      pone(uno,Math.min(suave(tramo(y,20.75,21.1)),1-suave(tramo(y,22.2,22.5))),'translate3d(0,'+((1-suave(tramo(y,20.75,21.1)))*28).toFixed(1)+'px,0)');
-      pone(dos,Math.min(suave(tramo(y,22.6,22.95)),1-suave(tramo(y,24.85,25.15))));
-      locales.forEach(function(x,k){
-        a=suave(tramo(y,22.65+k*.22,23.25+k*.22));
-        pone(x,Math.min(a,1-suave(tramo(y,24.85,25.2))),'translate3d(0,'+((1-a)*H*(movil?-.2:.5)).toFixed(1)+'px,0) rotate('+((1-a)*(k-1)*8).toFixed(2)+'deg)');
-      });
-      juego.style.clipPath='inset(0 0 0 '+((1-suave(tramo(y,23.6,24.5)))*88+6).toFixed(1)+'%)';
-    }
-
     // 4. Dentro de los sistemas (sus tiempos parten de cero en y0)
-    var y0=y;y-=8.55;
+    var y0=y;y-=3.2;
     var enD=y>16.4;
     dentro.style.visibility=enD?'visible':'hidden';
     if(enD)dentro.style.opacity=suave(tramo(y,16.4,17)).toFixed(3);
